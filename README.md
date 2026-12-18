@@ -217,7 +217,7 @@ The folders `agents/` and `sim/` are mounted into the containers. Thus a new age
 
 ## Project status
 
-The status comes from [docs/DELIVERY_CHECKLIST.md](docs/DELIVERY_CHECKLIST.md). On 15 Dec 2026, a full re-test on a laptop passed 31 of 31 checks ([log](docs/evidence/retest_2026-12-15_log.txt)).
+The status comes from [docs/DELIVERY_CHECKLIST.md](docs/DELIVERY_CHECKLIST.md) (status of 18 Dec 2026; section 8 says if each deliverable is ready to hand in). On 15 Dec 2026, a full re-test on a laptop passed 31 of 31 checks ([log](docs/evidence/retest_2026-12-15_log.txt)). Of the 11 lines of the brief, 8 are done and 3 are done in part.
 
 | Requirement | Status | Note |
 | --- | --- | --- |
@@ -230,7 +230,7 @@ The status comes from [docs/DELIVERY_CHECKLIST.md](docs/DELIVERY_CHECKLIST.md). 
 | Sample simulation and AI, on a laptop and on the cloud | 🟡 In part | Laptop: done. Cloud: on 18 Dec 2026 the team lead ran the system on an AWS EC2 computer, and the 2 robots moved. No cloud screenshot is in `docs/evidence/` yet. |
 | Documents to add simulations, AI and physical robots | ✅ Done | [docs/ADD_SIMULATION_AND_AI.md](docs/ADD_SIMULATION_AND_AI.md), [docs/PHYSICAL_ROBOT_INTEGRATION.md](docs/PHYSICAL_ROBOT_INTEGRATION.md) |
 
-**Not tested:** real robot hardware (not in the scope), the two-computer test, Codespaces, and `terraform apply`.
+**Not tested:** real robot hardware (not in the scope), the two-computer test, Codespaces, and `terraform apply`. **Not saved:** the picture of the cloud view (`docs/evidence/cloud_view.png`).
 
 ## Folder structure
 

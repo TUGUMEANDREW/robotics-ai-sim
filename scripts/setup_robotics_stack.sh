@@ -406,7 +406,8 @@ if [ -n "$SUDO" ]; then
   if ! command -v sudo >/dev/null; then pf FAIL "sudo is not installed."; exit 1; fi
   if [ "$CHECK_ONLY" -eq 0 ]; then
     info "  Some steps need your password (sudo)."
-    if sudo -v; then
+    # Try sudo with no password first (AWS EC2: user "ubuntu" has no password), then ask.
+    if sudo -n true 2>/dev/null || sudo -v; then
       pf PASS "sudo works"
       ( while kill -0 $$ 2>/dev/null; do sudo -n true 2>/dev/null; sleep 50; done ) & KEEPALIVE_PID=$!
     else pf FAIL "sudo did not accept the password."; exit 1; fi

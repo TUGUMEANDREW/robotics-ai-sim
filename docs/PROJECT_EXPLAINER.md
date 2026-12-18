@@ -46,7 +46,7 @@
 
 **Comparison:** the test area is like a flight simulator for robot software. A pilot trains in a simulator before the pilot flies a real aircraft.
 
-**Status (11 Dec 2026):** the system does all five core tasks of the brief on a laptop, with evidence. The run on the cloud (AWS) is not done. We did not test a real robot, and we did not test two computers. Sections 2 and 13 give the details. On 15 Dec 2026 we ran all the laptop tests again: 31 of 31 checks passed (section 12).
+**Status (18 Dec 2026):** the system does all five core tasks of the brief on a laptop, with evidence. On 18 Dec 2026 the team lead ran the system on an AWS EC2 computer, and the 2 robots moved in the browser view. The evidence picture is not saved yet. We did not test a real robot, and we did not test two computers. Sections 2 and 13 give the details. On 15 Dec 2026 we ran all the laptop tests again: 31 of 31 checks passed (section 12).
 
 | In scope (the brief asks for it) | Out of scope (the brief does not ask for it) |
 | --- | --- |
@@ -88,10 +88,10 @@ flowchart LR
 | Core task 2: many AI agents in a shared simulation | 3 agent programs; 2 run at the same time in one world, each drives its own robot | ✅ Done, tested |
 | Core task 3: connect simulations to real robots with ROS 2 | A stand-in robot that acts like a real robot driver; the same agent drives it | 🟡 Proved on one computer. No hardware test. |
 | Core task 4: select and implement suitable simulations | 4 worlds; one is our own | ✅ Done, tested |
-| Core task 5: interactive view of the system while it runs | Live Gazebo window in a web browser; you can turn and zoom the view | ✅ Done on the laptop. 🟡 The cloud run is not done yet. |
+| Core task 5: interactive view of the system while it runs | Live Gazebo window in a web browser; you can turn and zoom the view | ✅ Done on the laptop. 🟡 Cloud view seen on 18 Dec 2026; picture not saved. |
 | "A means of training and testing" an AI | Reset, record, export to CSV, no-window mode | ✅ Done, tested |
 | Deliverable 1: Docker scripts and configuration files | This project folder | ✅ Done |
-| Deliverable 2: sample simulation and AI, locally and on the cloud | Local: done. Cloud: guide and files are ready | 🟡 Cloud run is open |
+| Deliverable 2: sample simulation and AI, locally and on the cloud | Local: done. Cloud: run on AWS EC2 on 18 Dec 2026 | 🟡 Cloud evidence not saved |
 | Deliverable 3: guide to add simulations and AI | `docs/ADD_SIMULATION_AND_AI.md` | ✅ Done |
 | Deliverable 4: guide to integrate physical robots | `docs/PHYSICAL_ROBOT_INTEGRATION.md` | ✅ Done |
 
@@ -544,7 +544,7 @@ All numbers are from Andrew's laptop on 11 Dec 2026 (16 CPU threads, 8 GB for Do
 | Restart of the `sim` container | Passed after the fix (bug B1) |
 | Logic tests (6 tests, no Docker) | ALL TESTS PASSED |
 | Cloud rehearsal: `sim` limited to 2 CPUs, `SCAN_TIMEOUT=3.0` | Passed in `arena` (1.3 scans each second) and `sandbox` (2.1 scans each second). The robots moved 3.1 m to 7.5 m in 60 s. Log: `evidence/cloud_rehearsal_2cpu_log.txt` |
-| Run on AWS | **Not done yet** |
+| Run on AWS (18 Dec 2026) | The 2 robots moved in the cloud browser view. **The evidence picture is not saved yet.** |
 
 **Re-test of 15 Dec 2026.** We built the two images again with no cache, and we ran all these tests again on the same laptop. **31 of 31 checks passed.** The numbers agree with the numbers of 11 Dec:
 
@@ -581,14 +581,14 @@ The full record is `evidence/retest_2026-12-15_log.txt`. The re-test did not inc
 | 2 | Many AI agents in a shared simulation | ✅ Yes | `evidence/rqt_graph_arena.png` |
 | 3 | Connect to real robots with ROS 2 | 🟡 In part | Stand-in robot on one computer; Guide 4. No hardware, no two-computer test. |
 | 4 | Suitable simulations | ✅ Yes | 4 worlds |
-| 5 | Interactive view, streamed | 🟡 In part | Works in the browser on the laptop. The cloud run is open. |
+| 5 | Interactive view, streamed | 🟡 In part | Works in the browser on the laptop. Cloud view seen on 18 Dec 2026; picture not saved. |
 | 6 | Means of training and testing | ✅ Yes | 6 test runs with CSV files and plots |
 | 7 | Docker scripts and configuration files | ✅ Yes | This folder |
-| 8 | Sample simulation and AI, locally and on the cloud | 🟡 In part | Local: yes. Cloud: guide ready, run open. |
+| 8 | Sample simulation and AI, locally and on the cloud | 🟡 In part | Local: yes. Cloud: run on 18 Dec 2026; evidence not saved. |
 | 9 | Guide: add simulations and AI | ✅ Yes | `ADD_SIMULATION_AND_AI.md` |
 | 10 | Guide: integrate physical robots | ✅ Yes | `PHYSICAL_ROBOT_INTEGRATION.md` |
 
-**In one sentence:** the system does all five core tasks on a laptop, with evidence; the one large open item is the run on the cloud.
+**In one sentence:** the system does all five core tasks on a laptop, with evidence; the system also ran on AWS on 18 Dec 2026; the evidence of that run is not saved yet.
 
 ## 14. Problems that we found, and the fixes
 
@@ -604,16 +604,15 @@ The review on 11 Dec found 38 findings. The full list is in [REVIEW_FINDINGS.md]
 
 ## 15. Presentation plan for the oral exam
 
-The lecturer said: "Do not allow only the team lead to present." The group has 6 members. This plan has 6 parts of about 2 minutes each. Write a name next to each part.
+The lecturer said: "Do not allow only the team lead to present." The lecturer also wants real output and code, not slides. The group has 5 members. This plan has 5 parts and takes about 25 minutes. The names are in the private plan of the group (not in GitHub).
 
-| Part | Speaker | Topic | Show | Key sentence |
+| Part | Minutes | Topic | Live output and code | Key sentence |
 | --- | --- | --- | --- | --- |
-| 1 | ________ | The problem and the objective | Section 1, Figure 1 | "We built a flight simulator for robot software." |
-| 2 | ________ | The architecture: layers and the contract | Figures 2 and 3 | "The agent does not know if the robot is real or simulated." |
-| 3 | ________ | Docker and the worlds | Demo steps 1, 2, 8 | "One command starts the system; one setting changes the world." |
-| 4 | ________ | The AI agents and the test tools | Demo steps 3, 6, 7; Figure 8 | "Different agents use the same interface, and each test run gives data." |
-| 5 | ________ | Real robots and safety | Demo steps 9, 10; Figure 9 | "The same agent drives the stand-in robot; if the agent stops, the robot stops." |
-| 6 | ________ | The cloud, the results, what is open | Figure 12; section 13 | "All core tasks run on a laptop; the cloud run is the largest open item." |
+| 1 | 4 | The brief, the repository and Docker | Demo step 1; `docker-compose.yml` | "One command starts the system." |
+| 2 | 5 | The worlds, the ROS 2 contract and the browser view | Demo steps 2, 5, 4; `docker/sim/start_sim.sh` | "The agent does not know if the robot is real or simulated." |
+| 3 | 5 | The AI agents | Demo steps 3, 7; `agents/robot_interface.py`, `agents/simple_agent.py` | "Different agents use the same interface." |
+| 4 | 5 | The test tools, the data and the code tests | Demo steps 6, 8; `scripts/check_all.sh` | "Each test run gives data." |
+| 5 | 6 | The real-robot path, the cloud run and the status | Demo steps 9, 10, 11; live cloud view; `stand_in_robot/fake_robot.py` | "If the agent stops, the robot stops." |
 
 **Each member must be able to:** start the system, open the browser view, read an agent log, and explain the three topics (`scan`, `odom`, `cmd_vel`). The 58 likely questions, with answers, are in `deliverables/Lecturer_FAQ.docx`. To practise, open the presentation preparation pack `presentation/Presentation_Prep_Pack.html` in a web browser. The FAQ and the pack are not in the public GitHub repository. The diagrams for the slides are in `docs/diagrams/`.
 

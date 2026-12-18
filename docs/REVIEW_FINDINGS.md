@@ -29,14 +29,14 @@
 
 1. **The starter code worked, but it had 12 bugs, and 8 of them show only when you run it.** The worst bug: after `docker compose restart sim`, the simulation did not start again, and the container still showed "Up" (bug B1).
 2. **The two guides that the brief asks for (deliverables 3 and 4) did not exist.** We wrote them, and we tested the main procedures.
-3. **The cloud run is still not done.** This is the largest open item against the brief. All files and the guide are ready, and a test with 2 CPUs on the laptop shows what to expect.
+3. **The cloud run is done, but its evidence is not saved.** On 18 Dec 2026 the team lead ran the system on an AWS EC2 computer, and the 2 robots moved in the browser view. The evidence picture is not saved yet. (Status of 18 Dec 2026.)
 
 ## 2. Gaps against the brief and the project status
 
 | ID | Gap | Source | Status | What we did / what to do |
 | --- | --- | --- | --- | --- |
 | G1 | The handoff said "nothing is known after 2 Dec". The group chat shows more: the deadline moved to 7 Dec; two members showed worlds `diff_drive` and `sandbox` in the browser on 5 Dec; an oral exam on the project comes next. | Chat export | Fixed | This review used the chat as the status. |
-| G2 | The plan has 5 persons. The chat group has 6 members. Nobody wrote names next to the roles. | WORKPLAN §5, chat | Open | The group assigns the roles. The explainer has a presentation split for 6 speakers. |
+| G2 | The plan has 5 persons. The chat group has 6 members. Nobody wrote names next to the roles. | WORKPLAN §5, chat | Fixed (18 Dec) | The group has 5 members. Each member presents one of the 5 parts (explainer, section 15). |
 | G3 | Deliverable 3 (guide: add simulations and AI) did not exist. | HANDOFF §9 | Fixed | `docs/ADD_SIMULATION_AND_AI.md` |
 | G4 | Deliverable 4 (guide: physical robots) did not exist. | HANDOFF §9 | Fixed | `docs/PHYSICAL_ROBOT_INTEGRATION.md` |
 | G5 | Deliverable 2 asks for a run "locally **and on the cloud**". The group did no cloud run. No cloud guide existed. | Brief, HANDOFF §8 | **Open** | `cloud/AWS_DEPLOY.md` and a Terraform file are ready. A member with an AWS account must do the run (about 1 hour). |
@@ -104,9 +104,9 @@ The group's rule is: accept valid feedback, reject invalid feedback, and say whi
 
 | No. | Item | Who | Effort | Priority |
 | --- | --- | --- | --- | --- |
-| 1 | Run on AWS with `cloud/AWS_DEPLOY.md`; save `docs/evidence/cloud_view.png` | A member with AWS credits | About 1 hour | **High** (deliverable 2) |
-| 2 | Put this project folder in the group's GitHub repository | Andrew | 10 minutes | **High** (deliverable 1) |
-| 3 | Write the names of the 6 members next to the roles; agree who presents which part | The group | 15 minutes | High (oral exam) |
+| 1 | Save the evidence of the AWS run of 18 Dec 2026: `docs/evidence/cloud_view.png` and 2 logs (`cloud/AWS_DEPLOY.md`) | Andrew | 30 minutes | **High** (deliverable 2) |
+| 2 | Put this project folder in the group's GitHub repository | Andrew | Done 18 Dec 2026 | Done |
+| 3 | Write the names of the 5 members next to the presentation parts | The group | Done 18 Dec 2026 | Done |
 | 4 | Each member starts the system one time on their own laptop (or in Codespaces) | All | 30 minutes each | High (oral exam) |
 | 5 | Record a demo video of 3 to 5 minutes | Two members | 30 minutes | Medium |
 | 6 | Two-computer test of the stand-in robot | A member with AWS credits | About 1 hour | Low (stretch) |

@@ -4,7 +4,7 @@ A Google Cloud option is in `GCP_DEPLOY.md`.
 
 > The text uses ASD-STE100 (Simplified Technical English) where possible.
 >
-> **Status (11 Dec 2026):** the group did **not** run this guide on AWS yet. We tested the same containers on a laptop with a limit of 2 CPUs, which is the size of the cloud computer (part 6). Do parts 1 to 5 one time before the demo. Save the screenshot as `docs/evidence/cloud_view.png`.
+> **Status (18 Dec 2026):** the team lead ran the system on an AWS EC2 computer (AWS Free plan), and the 2 robots moved in the browser view. **The evidence is not saved yet:** do part 4, step 4 at the next run. The run found 2 facts that this guide did not have: (1) an account on the new AWS Free plan can have a fixed Region (for Uganda: Europe (Stockholm), `eu-north-1`); use the Region that the console shows. (2) On EC2 the user `ubuntu` has no password; `scripts/setup_robotics_stack.sh` now tries `sudo` with no password first.
 
 ## Contents
 
