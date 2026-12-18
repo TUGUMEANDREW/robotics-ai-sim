@@ -1,0 +1,28 @@
+# REQUIREMENTS - Robotics AI Simulation (OneModel project)
+#
+# This project needs NO Python packages on your computer.
+# All Python code runs inside Docker containers. The base image
+# osrf/ros:jazzy-desktop-full already has the packages (rclpy, matplotlib, numpy, Pillow).
+# Thus "pip install -r requirements.txt" installs nothing. This is correct.
+#
+# The list below is for information: what you need, and the versions that we tested (11 Dec 2026).
+#
+# ---- On your computer (the setup scripts in scripts/ install these) ----
+#   Docker Engine or Docker Desktop   24 or newer      tested: 28.3.2
+#   Docker Compose                    v2               tested: 2.38.2
+#   Git                               2.x              tested: 2.56.1
+#   Python                            3.10 or newer    only for scripts/check_all.sh
+#   Windows only: WSL2 + Ubuntu 24.04
+#   Optional: shellcheck (sudo apt install shellcheck), Terraform 1.x
+#
+# ---- Inside the containers (you install nothing) ----
+#   ROS 2                             Jazzy
+#   Gazebo                            Harmonic (gz-sim 8.11)
+#   Python                            3.12
+#   ros-jazzy-nav2-minimal-tb3-sim    TurtleBot3 models for the world "sandbox"
+#   xvfb, x11vnc, novnc, websockify, fluxbox, xterm     the browser view
+#
+# ---- Optional, on your computer, to analyse test recordings (CSV files) ----
+# Remove the "#" in front of the next two lines if you want pip to install them.
+# pandas>=2.0
+# matplotlib>=3.6

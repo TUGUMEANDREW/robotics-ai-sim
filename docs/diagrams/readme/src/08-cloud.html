@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Run on the cloud</title>
+  <!-- diagram-design skill, profile onemodel-study-blue (font source: system). No web fonts, no scripts. -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #FFFFFF;
+      color: #0E1830;
+      padding: 2rem;
+    }
+    .frame { max-width: 1040px; margin: 0 auto; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow {
+      font-family: Consolas, 'Courier New', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #33415C;
+      margin-bottom: 0.5rem;
+    }
+    h1 {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.6rem;
+      font-weight: 400;
+      color: #0E1830;
+      margin-bottom: 1.25rem;
+    }
+    svg { width: 100%; min-width: 960px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Deployment · README diagram 8</p>
+    <h1>Run on the cloud</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 568" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="08-cloud-title 08-cloud-desc">
+        <title id="08-cloud-title">Run on the cloud</title>
+        <desc id="08-cloud-desc">The laptop browser reaches the sim container on an AWS EC2 computer through an SSH tunnel on port 22; port 6080 stays closed to the internet; the cloud run is not done yet.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#33415C"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1F5BC4"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1F5BC4"/></marker>
+          <marker id="arrow-open" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polyline points="0 0, 8 3, 0 6" fill="none" stroke="#33415C" stroke-width="1"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="40" y="56" width="280" height="352" rx="8" fill="#EDF3FB" stroke="#B6C7E0" stroke-width="1.2"/><text x="56" y="80" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start" letter-spacing="0.06em">YOUR LAPTOP</text>
+<rect x="440" y="56" width="480" height="352" rx="8" fill="#EDF3FB" stroke="#B6C7E0" stroke-width="1.2"/><text x="456" y="80" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start" letter-spacing="0.06em">AWS EC2 m7i-flex.large · Ubuntu 24.04</text><text x="456" y="100" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start">only port 22 is open, only for your IP</text>
+<path d="M 180,200 V 280" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="188" y="233" width="84" height="14" rx="2" fill="#EDF3FB"/><text x="230" y="244" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.04em">PORT 6080</text>
+<line x1="600" y1="216" x2="600" y2="280" stroke="#33415C" stroke-width="1.5"/>
+<rect x="608" y="241" width="52" height="14" rx="2" fill="#EDF3FB"/><text x="634" y="252" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.04em">ROS 2</text>
+<path d="M 296,328 H 480" fill="none" stroke="#1F5BC4" stroke-width="1.8" marker-end="url(#arrow-accent)"/>
+<rect x="342" y="306" width="92" height="14" rx="2" fill="#FFFFFF"/><text x="388" y="317" fill="#1F5BC4" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.04em">SSH TUNNEL</text>
+<rect x="354" y="336" width="68" height="14" rx="2" fill="#FFFFFF"/><text x="388" y="347" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.04em">PORT 22</text>
+<rect x="64" y="112" width="232" height="88" rx="6" fill="#FFFFFF"/>
+<rect x="64" y="112" width="232" height="88" rx="6" fill="rgba(14,24,48,0.03)" stroke="rgba(14,24,48,0.45)" stroke-width="1.2"/>
+<text x="180" y="148" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Web browser</text>
+<text x="180" y="172" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">http://localhost:6080</text>
+<rect x="64" y="280" width="232" height="96" rx="6" fill="#FFFFFF"/>
+<rect x="64" y="280" width="232" height="96" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<text x="180" y="320" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">SSH client</text>
+<text x="180" y="344" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">ssh -L 6080:localhost:6080</text>
+<rect x="480" y="136" width="240" height="80" rx="6" fill="#FFFFFF"/>
+<rect x="480" y="136" width="240" height="80" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<text x="600" y="170" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">agent1, agent2</text>
+<text x="600" y="192" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">same compose file</text>
+<rect x="480" y="280" width="240" height="96" rx="6" fill="#FFFFFF"/>
+<rect x="480" y="280" width="240" height="96" rx="6" fill="#D6E6FB" stroke="#1F5BC4" stroke-width="1.6"/>
+<text x="600" y="312" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">sim container</text>
+<text x="600" y="336" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">Gazebo + browser view</text>
+<text x="600" y="356" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">6080 on 127.0.0.1 only</text>
+<rect x="752" y="136" width="144" height="240" rx="6" fill="#FFFFFF"/>
+<rect x="752" y="136" width="144" height="240" rx="6" fill="rgba(14,24,48,0.05)" stroke="#33415C" stroke-width="1.2"/>
+<text x="824" y="176" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Computer</text>
+<text x="824" y="208" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">2 CPUs</text>
+<text x="824" y="232" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">8 GB memory</text>
+<text x="824" y="256" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">30 GiB disk</text>
+<text x="824" y="280" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">no graphics card</text>
+<rect x="40" y="440" width="880" height="88" rx="6" fill="#FFFFFF"/>
+<rect x="40" y="440" width="880" height="88" rx="6" fill="#EDF3FB" stroke="#B6C7E0" stroke-width="1.2"/>
+<rect x="48" y="448" width="60" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="78" y="460" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">STATUS</text>
+<text x="480" y="486" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Guide and Terraform file ready. Cloud run not done on 15 Dec 2026.</text>
+<text x="480" y="510" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">A 2-CPU rehearsal on the laptop passed.</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

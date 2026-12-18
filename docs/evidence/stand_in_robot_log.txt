@@ -1,0 +1,12 @@
+stand_in_robot-1  | [INFO] [1797020541.565912795] [robot3_stand_in_robot]: commands received: 112, position x=1.59 y=0.41
+stand_in_robot-1  | [INFO] [1797020543.565583596] [robot3_stand_in_robot]: commands received: 132, position x=1.65 y=0.80
+stand_in_robot-1  | [INFO] [1797020545.570146170] [robot3_stand_in_robot]: commands received: 152, position x=1.65 y=1.16
+agent3-1          | [INFO] [1797020542.273012367] [robot3_simple_agent]: scans received: 120, nearest object ahead: 0.67 m
+stand_in_robot-1  | [INFO] [1797020547.572512160] [robot3_stand_in_robot]: commands received: 171, position x=1.64 y=1.42
+agent3-1          | [INFO] [1797020544.266691077] [robot3_simple_agent]: scans received: 140, nearest object ahead: 0.78 m
+agent3-1          | [INFO] [1797020546.468441088] [robot3_simple_agent]: scans received: 160, nearest object ahead: 0.72 m
+stand_in_robot-1  | [INFO] [1797020549.569656543] [robot3_stand_in_robot]: commands received: 191, position x=1.43 y=1.54
+stand_in_robot-1  | [INFO] [1797020551.564832837] [robot3_stand_in_robot]: commands received: 211, position x=1.08 y=1.62
+agent3-1          | [INFO] [1797020548.264563461] [robot3_simple_agent]: scans received: 180, nearest object ahead: 0.61 m
+agent3-1          | [INFO] [1797020550.262064931] [robot3_simple_agent]: scans received: 200, nearest object ahead: 0.63 m
+agent3-1          | [INFO] [1797020552.265444978] [robot3_simple_agent]: scans received: 220, nearest object ahead: 0.75 m

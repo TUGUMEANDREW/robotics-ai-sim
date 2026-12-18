@@ -1,0 +1,35 @@
+# Secrets and local settings - never put these in GitHub
+.env
+*.pem
+*.key
+# Test recordings (large files)
+tests/run_*/
+# Python
+__pycache__/
+*.pyc
+# Terraform (optional step E8)
+.terraform/
+*.tfstate
+*.tfstate.*
+# Reports and logs written by the setup scripts
+setup_report_*.txt
+setup_log_*.log
+# Document build tools (optional)
+node_modules/
+# Work notes for the next session (status and open questions; not a part of the delivery)
+handoffs/
+# Lock files of Microsoft Word
+~$*
+# Private to the group: names, student numbers, exam preparation (repository is public)
+deliverables/
+presentation/
+tools/
+# Local assistant settings
+CLAUDE.md
+.claude/
+.diagram-design
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

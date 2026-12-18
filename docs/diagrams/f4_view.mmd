@@ -1,0 +1,3 @@
+flowchart LR
+    G["Gazebo window"] --> X["Xvfb<br/>screen in memory"] --> V["x11vnc<br/>shares the screen"] --> N["noVNC<br/>web page, port 6080"] --> B["Web browser<br/>of the user"]
+    B -. "mouse and keyboard" .-> G

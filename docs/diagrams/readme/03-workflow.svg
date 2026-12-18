@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 464" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="03-workflow-title 03-workflow-desc" id="d-03-workflow-root">
+        <title id="03-workflow-title">The end-to-end workflow of a user</title>
+        <desc id="03-workflow-desc">Eight steps from installation to stop: install, configure, build and start, watch, test, analyse, change, stop, with a loop from change back to watch.</desc>
+        <defs>
+      <style>#d-03-workflow-root { font-family: Arial, Helvetica, sans-serif; color: #0E1830; }
+      #d-03-workflow-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#d-03-workflow-root .diagram-container { overflow-x: visible; }
+}</style>
+          <marker id="d-03-workflow-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#33415C"/></marker>
+          <marker id="d-03-workflow-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1F5BC4"/></marker>
+          <marker id="d-03-workflow-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1F5BC4"/></marker>
+          <marker id="d-03-workflow-arrow-open" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polyline points="0 0, 8 3, 0 6" fill="none" stroke="#33415C" stroke-width="1"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#FFFFFF"/>
+<path d="M 244,120 H 268" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#d-03-workflow-arrow)"/>
+<path d="M 468,120 H 492" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#d-03-workflow-arrow)"/>
+<path d="M 692,120 H 716" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#d-03-workflow-arrow)"/>
+<path d="M 848,176 V 272" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#d-03-workflow-arrow)"/>
+<path d="M 716,328 H 692" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#d-03-workflow-arrow)"/>
+<path d="M 492,328 H 468" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#d-03-workflow-arrow)"/>
+<path d="M 268,328 H 244" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#d-03-workflow-arrow)"/>
+<path d="M 368,272 V 232 Q 368,224 376,224 H 776 Q 784,224 784,216 V 176" fill="none" stroke="#1F5BC4" stroke-width="1.5" marker-end="url(#d-03-workflow-arrow-accent)"/>
+<rect x="546" y="202" width="60" height="14" rx="2" fill="#FFFFFF"/><text x="576" y="213" fill="#1F5BC4" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.04em">REPEAT</text>
+<rect x="44" y="64" width="200" height="112" rx="6" fill="#FFFFFF"/>
+<rect x="44" y="64" width="200" height="112" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="52" y="72" width="60" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="82" y="84" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">STEP 1</text>
+<text x="144" y="112" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Install</text>
+<text x="144" y="136" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">WSL 2, Docker Desktop</text>
+<text x="144" y="156" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">Git</text>
+<rect x="268" y="64" width="200" height="112" rx="6" fill="#FFFFFF"/>
+<rect x="268" y="64" width="200" height="112" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="276" y="72" width="60" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="306" y="84" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">STEP 2</text>
+<text x="368" y="112" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Configure</text>
+<text x="368" y="136" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">cp .env.example .env</text>
+<text x="368" y="156" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">set VNC_PASSWORD</text>
+<rect x="492" y="64" width="200" height="112" rx="6" fill="#FFFFFF"/>
+<rect x="492" y="64" width="200" height="112" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="500" y="72" width="60" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="530" y="84" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">STEP 3</text>
+<text x="592" y="112" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Build and start</text>
+<text x="592" y="136" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">docker compose up -d</text>
+<text x="592" y="156" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">--build</text>
+<rect x="716" y="64" width="200" height="112" rx="6" fill="#FFFFFF"/>
+<rect x="716" y="64" width="200" height="112" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="724" y="72" width="60" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="754" y="84" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">STEP 4</text>
+<text x="816" y="112" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Watch</text>
+<text x="816" y="136" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">http://localhost:6080</text>
+<text x="816" y="156" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">in a web browser</text>
+<rect x="44" y="272" width="200" height="112" rx="6" fill="#FFFFFF"/>
+<rect x="44" y="272" width="200" height="112" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="52" y="280" width="60" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="82" y="292" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">STEP 8</text>
+<text x="144" y="320" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Stop</text>
+<text x="144" y="344" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">docker compose down</text>
+<rect x="268" y="272" width="200" height="112" rx="6" fill="#FFFFFF"/>
+<rect x="268" y="272" width="200" height="112" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="276" y="280" width="60" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="306" y="292" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">STEP 7</text>
+<text x="368" y="320" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Change</text>
+<text x="368" y="344" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">edit .env: world, agent</text>
+<text x="368" y="364" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">docker compose up -d</text>
+<rect x="492" y="272" width="200" height="112" rx="6" fill="#FFFFFF"/>
+<rect x="492" y="272" width="200" height="112" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="500" y="280" width="60" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="530" y="292" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">STEP 6</text>
+<text x="592" y="320" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Analyse</text>
+<text x="592" y="344" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">CSV files, path.png,</text>
+<text x="592" y="364" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">summary.txt</text>
+<rect x="716" y="272" width="200" height="112" rx="6" fill="#FFFFFF"/>
+<rect x="716" y="272" width="200" height="112" rx="6" fill="#D6E6FB" stroke="#1F5BC4" stroke-width="1.6"/>
+<rect x="724" y="280" width="60" height="16" rx="2" fill="none" stroke="#1F5BC4" stroke-width="0.8"/><text x="754" y="292" fill="#1F5BC4" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">STEP 5</text>
+<text x="816" y="320" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Test</text>
+<text x="816" y="344" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">scripts/reset_world.sh</text>
+<text x="816" y="364" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">scripts/record_test.sh 60</text>
+<text x="480" y="432" fill="#33415C" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-style="italic">Steps 1 and 2 are one time only. Do steps 4 to 7 again for each test.</text>
+      </svg>

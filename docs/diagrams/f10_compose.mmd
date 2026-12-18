@@ -1,0 +1,7 @@
+flowchart TB
+    U["One command:<br/>docker compose up -d --build"] --> E[".env file<br/>WORLD, AGENT1, AGENT2"]
+    E --> S["sim<br/>image robotics-sim"]
+    E --> A1["agent1<br/>image robotics-agent"]
+    E --> A2["agent2<br/>image robotics-agent"]
+    E -. "only with --profile robot" .-> SR["stand_in_robot"]
+    E -. "only with --profile robot" .-> A3["agent3"]

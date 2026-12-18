@@ -1,0 +1,10 @@
+flowchart LR
+    AI["AI program<br/>(agent)"] -- "speed commands" --> TA
+    TA -- "laser data and position" --> AI
+    subgraph TA["Test area (this project)"]
+        direction TB
+        S["Simulated robots<br/>in a 3D world"]
+        R["Stand-in robot<br/>(real-robot path)"]
+    end
+    TA -- "live picture" --> P["People watch<br/>in a web browser"]
+    TA -- "recorded data" --> D["CSV files and plots<br/>for comparison"]

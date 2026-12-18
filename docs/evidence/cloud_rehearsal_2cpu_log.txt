@@ -1,0 +1,22 @@
+=== World arena: sim container limited to 2 CPUs, SCAN_TIMEOUT=3.0
+ Container robotics-ai-sim-sim-1  Started
+robotics-ai-sim-sim-1 cpu=193.15% mem=774.2MiB / 7.594GiB
+Test run: run_20261211_233714
+robot   positions  commands  scans  distance_m  nearest_object_m
+robot1        156       563     78        3.10  0.26
+robot2        156       576     78        4.65  0.26
+Done. Open tests/run_20261211_233714/summary.txt and tests/run_20261211_233714/path.png
+agent1-1  | [INFO] [1797021509.318890871] [robot1_simple_agent]: scans received: 357, nearest object ahead: 2.25 m
+agent1-1  | [INFO] [1797021511.319376936] [robot1_simple_agent]: scans received: 359, nearest object ahead: 2.26 m
+agent1-1  | [INFO] [1797021513.316763197] [robot1_simple_agent]: scans received: 361, nearest object ahead: 2.28 m
+=== World sandbox: sim container limited to 2 CPUs, SCAN_TIMEOUT=3.0
+ Container robotics-ai-sim-sim-1  Started
+robotics-ai-sim-sim-1 cpu=200.87% mem=868.1MiB / 7.594GiB
+Test run: run_20261211_234050
+robot   positions  commands  scans  distance_m  nearest_object_m
+robot1        691       578    124        4.39  0.29
+robot2        691       578    125        7.45  0.10
+Done. Open tests/run_20261211_234050/summary.txt and tests/run_20261211_234050/path.png
+agent1-1  | [INFO] [1797021719.311272963] [robot1_simple_agent]: scans received: 750, nearest object ahead: 1.26 m
+agent1-1  | [INFO] [1797021721.304680383] [robot1_simple_agent]: scans received: 754, nearest object ahead: 1.17 m
+agent1-1  | [INFO] [1797021723.305135299] [robot1_simple_agent]: scans received: 757, nearest object ahead: 1.11 m

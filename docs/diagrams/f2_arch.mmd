@@ -1,0 +1,26 @@
+flowchart LR
+    B["Web browser<br/>localhost:6080"]
+    subgraph SIM["Container: sim"]
+        direction TB
+        V["Browser desktop<br/>(noVNC)"]
+        G["Gazebo<br/>3D world, robot1, robot2"]
+        BR["Bridge<br/>Gazebo to ROS 2"]
+        V --- G --- BR
+    end
+    subgraph NET["ROS 2 messages (domain 30)"]
+        direction TB
+        T1["/robot1/scan, odom, cmd_vel"]
+        T2["/robot2/scan, odom, cmd_vel"]
+        T3["/robot3/scan, odom, cmd_vel"]
+    end
+    A1["Container: agent1<br/>simple_agent"]
+    A2["Container: agent2<br/>circle_agent"]
+    A3["Container: agent3<br/>simple_agent"]
+    SR["Container: stand_in_robot<br/>robot3"]
+    B <--> V
+    BR <--> T1
+    BR <--> T2
+    T1 <--> A1
+    T2 <--> A2
+    T3 <--> A3
+    SR <--> T3

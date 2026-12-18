@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 496" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="09-extend-title 09-extend-desc" id="d-09-extend-root">
+        <title id="09-extend-title">Add your own AI agent or world</title>
+        <desc id="09-extend-desc">Six steps add a new AI agent and three steps add a new world; both work with no image build because the folders are mounted into the containers.</desc>
+        <defs>
+      <style>#d-09-extend-root { font-family: Arial, Helvetica, sans-serif; color: #0E1830; }
+      #d-09-extend-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#d-09-extend-root .diagram-container { overflow-x: visible; }
+}</style>
+          <marker id="d-09-extend-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#33415C"/></marker>
+          <marker id="d-09-extend-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1F5BC4"/></marker>
+          <marker id="d-09-extend-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1F5BC4"/></marker>
+          <marker id="d-09-extend-arrow-open" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polyline points="0 0, 8 3, 0 6" fill="none" stroke="#33415C" stroke-width="1"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="48" y="48" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start" letter-spacing="0.08em">ADD AN AI AGENT · NO IMAGE BUILD</text>
+<rect x="48" y="76" width="144" height="24" fill="#0e1830" fill-opacity="0.05"/>
+<rect x="192" y="76" width="144" height="24" fill="#D6E6FB"/>
+<line x1="192" y1="76" x2="336" y2="76" stroke="#1F5BC4" stroke-width="1"/>
+<line x1="192" y1="100" x2="336" y2="100" stroke="#1F5BC4" stroke-width="1"/>
+<rect x="336" y="76" width="144" height="24" fill="#0e1830" fill-opacity="0.05"/>
+<rect x="480" y="76" width="144" height="24" fill="#0e1830" fill-opacity="0.09"/>
+<rect x="624" y="76" width="144" height="24" fill="#0e1830" fill-opacity="0.05"/>
+<rect x="768" y="76" width="144" height="24" fill="#0e1830" fill-opacity="0.09"/>
+<circle cx="120" cy="88" r="22" fill="#FFFFFF"/>
+<circle cx="120" cy="88" r="22" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<text x="120" y="94" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">1</text>
+<text x="120" y="144" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Copy</text>
+<text x="120" y="168" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">circle_agent.py</text>
+<text x="120" y="188" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">→ my_agent.py</text>
+<circle cx="264" cy="88" r="22" fill="#FFFFFF"/>
+<circle cx="264" cy="88" r="22" fill="#D6E6FB" stroke="#1F5BC4" stroke-width="1.6"/>
+<text x="264" y="94" fill="#1F5BC4" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">2</text>
+<text x="264" y="144" fill="#1F5BC4" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Write decide()</text>
+<text x="264" y="168" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">CommandSender</text>
+<text x="264" y="188" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">.send(speed, turn)</text>
+<circle cx="408" cy="88" r="22" fill="#FFFFFF"/>
+<circle cx="408" cy="88" r="22" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<text x="408" y="94" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">3</text>
+<text x="408" y="144" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Select it</text>
+<text x="408" y="168" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">in .env:</text>
+<text x="408" y="188" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">AGENT2=my_agent</text>
+<circle cx="552" cy="88" r="22" fill="#FFFFFF"/>
+<circle cx="552" cy="88" r="22" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<text x="552" y="94" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">4</text>
+<text x="552" y="144" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Start</text>
+<text x="552" y="168" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">docker compose</text>
+<text x="552" y="188" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">up -d</text>
+<circle cx="696" cy="88" r="22" fill="#FFFFFF"/>
+<circle cx="696" cy="88" r="22" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<text x="696" y="94" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">5</text>
+<text x="696" y="144" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Read the log</text>
+<text x="696" y="168" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">docker compose</text>
+<text x="696" y="188" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">logs agent2</text>
+<circle cx="840" cy="88" r="22" fill="#FFFFFF"/>
+<circle cx="840" cy="88" r="22" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<text x="840" y="94" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">6</text>
+<text x="840" y="144" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Run the checks</text>
+<text x="840" y="168" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">scripts/</text>
+<text x="840" y="188" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">check_all.sh</text>
+<line x1="48" y1="232" x2="912" y2="232" stroke="#0e1830" stroke-width="0.8" stroke-opacity="0.12"/>
+<text x="48" y="268" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start" letter-spacing="0.08em">ADD A WORLD · NO IMAGE BUILD</text>
+<rect x="48" y="296" width="288" height="24" fill="#0e1830" fill-opacity="0.05"/>
+<rect x="336" y="296" width="288" height="24" fill="#0e1830" fill-opacity="0.09"/>
+<rect x="624" y="296" width="288" height="24" fill="#0e1830" fill-opacity="0.05"/>
+<circle cx="192" cy="308" r="22" fill="#FFFFFF"/>
+<circle cx="192" cy="308" r="22" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<text x="192" y="314" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">1</text>
+<text x="192" y="364" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">World file</text>
+<text x="192" y="388" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">sim/worlds/my_world.sdf</text>
+<text x="192" y="408" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">walls, objects, robots</text>
+<circle cx="480" cy="308" r="22" fill="#FFFFFF"/>
+<circle cx="480" cy="308" r="22" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<text x="480" y="314" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">2</text>
+<text x="480" y="364" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Launch file</text>
+<text x="480" y="388" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">sim/launch/my_world.launch.py</text>
+<text x="480" y="408" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">Gazebo + bridge: contract names</text>
+<circle cx="768" cy="308" r="22" fill="#FFFFFF"/>
+<circle cx="768" cy="308" r="22" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<text x="768" y="314" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">3</text>
+<text x="768" y="364" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Select it</text>
+<text x="768" y="388" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">WORLD=my_world in .env</text>
+<text x="768" y="408" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">docker compose up -d</text>
+<text x="480" y="464" fill="#33415C" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-style="italic">The folders agents/ and sim/ are mounted into the containers. A change needs no image build.</text>
+      </svg>

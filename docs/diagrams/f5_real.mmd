@@ -1,0 +1,7 @@
+flowchart LR
+    AG["The same agent code<br/>simple_agent"]
+    C{{"The contract:<br/>/robotN/scan<br/>/robotN/odom<br/>/robotN/cmd_vel"}}
+    AG <--> C
+    C <--> S["Simulated robot<br/>(Gazebo): tested"]
+    C <--> F["Stand-in robot<br/>(fake_robot.py): tested"]
+    C <-.-> H["Real robot<br/>(hardware): guide only"]

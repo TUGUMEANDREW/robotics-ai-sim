@@ -1,0 +1,9 @@
+flowchart LR
+    subgraph L["Laptop of a member"]
+        BR["Web browser<br/>localhost:6080"]
+    end
+    subgraph AWS["AWS cloud computer (EC2, 2 CPUs, 8 GB)"]
+        D["Docker: the same 3 containers"]
+    end
+    BR == "SSH tunnel (encrypted, port 22)" ==> D
+    X["Internet"] -. "port 6080 is closed" .-x D

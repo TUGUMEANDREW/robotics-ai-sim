@@ -1,0 +1,12 @@
+{
+  "name": "robotics-ai-sim (plan B cloud: GitHub Codespaces)",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "hostRequirements": { "cpus": 2, "memory": "8gb", "storage": "32gb" },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": { "label": "Simulation view (noVNC)", "onAutoForward": "notify" }
+  }
+}

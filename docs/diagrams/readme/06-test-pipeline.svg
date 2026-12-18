@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="06-test-pipeline-title 06-test-pipeline-desc" id="d-06-test-pipeline-root">
+        <title id="06-test-pipeline-title">Test an AI: from a run to data</title>
+        <desc id="06-test-pipeline-desc">A test run as a data pipeline: reset the world, record the topics to an MCAP file, export them to three CSV files, a path plot and a summary, then compare the runs.</desc>
+        <defs>
+      <style>#d-06-test-pipeline-root { font-family: Arial, Helvetica, sans-serif; color: #0E1830; }
+      #d-06-test-pipeline-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#d-06-test-pipeline-root .diagram-container { overflow-x: visible; }
+}</style>
+          <marker id="d-06-test-pipeline-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#33415C"/></marker>
+          <marker id="d-06-test-pipeline-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1F5BC4"/></marker>
+          <marker id="d-06-test-pipeline-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1F5BC4"/></marker>
+          <marker id="d-06-test-pipeline-arrow-open" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polyline points="0 0, 8 3, 0 6" fill="none" stroke="#33415C" stroke-width="1"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#FFFFFF"/>
+<path d="M 280,124 H 360" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#d-06-test-pipeline-arrow)"/>
+<path d="M 600,124 H 680" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#d-06-test-pipeline-arrow)"/>
+<path d="M 800,184 V 264" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#d-06-test-pipeline-arrow)"/>
+<rect x="808" y="217" width="60" height="14" rx="2" fill="#FFFFFF"/><text x="838" y="228" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.04em">WRITES</text>
+<path d="M 520,368 H 320" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#d-06-test-pipeline-arrow)"/>
+<rect x="382" y="346" width="76" height="14" rx="2" fill="#FFFFFF"/><text x="420" y="357" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.04em">LOAD CSV</text>
+<path d="M 180,308 V 184" fill="none" stroke="#33415C" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#d-06-test-pipeline-arrow)"/>
+<rect x="188" y="239" width="76" height="14" rx="2" fill="#FFFFFF"/><text x="226" y="250" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.04em">NEXT RUN</text>
+<rect x="40" y="64" width="240" height="120" rx="6" fill="#FFFFFF"/>
+<rect x="40" y="64" width="240" height="120" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="48" y="72" width="68" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="82" y="84" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">1 RESET</text>
+<text x="160" y="112" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Reset the world</text>
+<text x="160" y="136" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">scripts/reset_world.sh</text>
+<text x="160" y="156" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">robots back to start</text>
+<rect x="360" y="64" width="240" height="120" rx="6" fill="#FFFFFF"/>
+<rect x="360" y="64" width="240" height="120" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="368" y="72" width="72" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="404" y="84" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">2 RECORD</text>
+<text x="480" y="112" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Record the topics</text>
+<text x="480" y="136" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">scripts/record_test.sh 60</text>
+<text x="480" y="156" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">ros2 bag: .mcap file</text>
+<rect x="680" y="64" width="240" height="120" rx="6" fill="#FFFFFF"/>
+<rect x="680" y="64" width="240" height="120" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="688" y="72" width="72" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="724" y="84" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">3 EXPORT</text>
+<text x="800" y="112" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Export to tables</text>
+<text x="800" y="136" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">scripts/export_run.py</text>
+<text x="800" y="156" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">automatic step</text>
+<rect x="520" y="264" width="400" height="208" rx="6" fill="#FFFFFF"/>
+<rect x="520" y="264" width="400" height="208" rx="6" fill="#D6E6FB" stroke="#1F5BC4" stroke-width="1.6"/>
+<rect x="528" y="272" width="68" height="16" rx="2" fill="none" stroke="#1F5BC4" stroke-width="0.8"/><text x="562" y="284" fill="#1F5BC4" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">DATASET</text>
+<text x="720" y="312" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">One test run = one dataset</text>
+<text x="720" y="336" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">tests/run_&lt;date&gt;_&lt;time&gt;/</text>
+<text x="544" y="364" fill="#0E1830" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start" font-weight="700">scan.csv</text>
+<text x="680" y="364" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start">what the agent saw</text>
+<text x="544" y="386" fill="#0E1830" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start" font-weight="700">cmd_vel.csv</text>
+<text x="680" y="386" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start">what the agent decided</text>
+<text x="544" y="408" fill="#0E1830" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start" font-weight="700">odom.csv</text>
+<text x="680" y="408" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start">what the robot did</text>
+<text x="544" y="430" fill="#0E1830" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start" font-weight="700">path.png</text>
+<text x="680" y="430" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start">the path of each robot</text>
+<text x="544" y="452" fill="#0E1830" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start" font-weight="700">summary.txt</text>
+<text x="680" y="452" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="start">one line for each robot</text>
+<rect x="40" y="308" width="280" height="120" rx="6" fill="#FFFFFF"/>
+<rect x="40" y="308" width="280" height="120" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="48" y="316" width="80" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="88" y="328" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">4 ANALYSE</text>
+<text x="180" y="356" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Compare the runs</text>
+<text x="180" y="380" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">pandas, Excel, Power BI</text>
+<text x="180" y="400" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">mean speed of each robot</text>
+      </svg>

@@ -1,0 +1,20 @@
+# Optional override for step C7: prove the robot connection between TWO computers.
+# It puts the stand-in robot or agent3 on the network of the computer itself (host network),
+# so that ROS 2 can find nodes on the other computer. ROS_STATIC_PEERS = the other computer's IP.
+#
+# Use on Linux computers only (for example two EC2 computers in the same subnet).
+# Docker Desktop on Windows (WSL2) puts containers behind an internal network (NAT),
+# so this override does not reach other computers from a Windows laptop.
+#
+# Computer A (robot):  docker compose -f docker-compose.yml -f docker-compose.robot-host.yml --profile robot up -d --no-deps stand_in_robot
+# Computer B (agent):  docker compose -f docker-compose.yml -f docker-compose.robot-host.yml --profile robot up -d --no-deps agent3
+services:
+  stand_in_robot:
+    network_mode: host
+    environment:
+      ROS_STATIC_PEERS: ${ROS_STATIC_PEERS:-}
+
+  agent3:
+    network_mode: host
+    environment:
+      ROS_STATIC_PEERS: ${ROS_STATIC_PEERS:-}

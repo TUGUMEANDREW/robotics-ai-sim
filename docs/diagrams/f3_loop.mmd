@@ -1,0 +1,6 @@
+flowchart LR
+    R["ROBOT<br/>simulated, stand-in or real"]
+    A["AI AGENT<br/>a Python program"]
+    R -- "1. SENSE: /robotN/scan (laser distances)<br/>and /robotN/odom (position)" --> A
+    A -- "3. ACT: /robotN/cmd_vel<br/>(forward speed, turn speed)" --> R
+    A -- "2. DECIDE<br/>10 times each second" --> A

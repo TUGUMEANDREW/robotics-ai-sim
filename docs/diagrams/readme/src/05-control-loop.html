@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The sense, decide, act loop</title>
+  <!-- diagram-design skill, profile onemodel-study-blue (font source: system). No web fonts, no scripts. -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #FFFFFF;
+      color: #0E1830;
+      padding: 2rem;
+    }
+    .frame { max-width: 1040px; margin: 0 auto; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow {
+      font-family: Consolas, 'Courier New', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #33415C;
+      margin-bottom: 0.5rem;
+    }
+    h1 {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.6rem;
+      font-weight: 400;
+      color: #0E1830;
+      margin-bottom: 1.25rem;
+    }
+    svg { width: 100%; min-width: 960px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Loop · README diagram 5</p>
+    <h1>The sense, decide, act loop</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="05-control-loop-title 05-control-loop-desc">
+        <title id="05-control-loop-title">The sense, decide, act loop</title>
+        <desc id="05-control-loop-desc">The robot sends laser and position data, the agent decides 10 times each second, and the command topic moves the robot; two safety timers stop the robot when data or commands stop.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#33415C"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1F5BC4"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1F5BC4"/></marker>
+          <marker id="arrow-open" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polyline points="0 0, 8 3, 0 6" fill="none" stroke="#33415C" stroke-width="1"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#FFFFFF"/>
+<path d="M 320,176 H 640" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="430" y="154" width="100" height="14" rx="2" fill="#FFFFFF"/><text x="480" y="165" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.04em">SENSOR DATA</text>
+<path d="M 780,256 V 404 Q 780,412 772,412 H 620" fill="none" stroke="#1F5BC4" stroke-width="1.8" marker-end="url(#arrow-accent)"/>
+<rect x="788" y="327" width="68" height="14" rx="2" fill="#FFFFFF"/><text x="822" y="338" fill="#1F5BC4" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.04em">COMMAND</text>
+<path d="M 340,412 H 188 Q 180,412 180,404 V 256" fill="none" stroke="#33415C" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="64" y="327" width="108" height="14" rx="2" fill="#FFFFFF"/><text x="118" y="338" fill="#5B6B86" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.04em">NEW POSITION</text>
+<path d="M 700,70 V 92" fill="none" stroke="rgba(14,24,48,0.4)" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="700" cy="94" r="2.5" fill="#0E1830"/>
+<path d="M 440,506 Q 424,504 424,480" fill="none" stroke="rgba(14,24,48,0.4)" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="424" cy="476" r="2.5" fill="#0E1830"/>
+<rect x="40" y="96" width="280" height="160" rx="6" fill="#FFFFFF"/>
+<rect x="40" y="96" width="280" height="160" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="48" y="104" width="68" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="82" y="116" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">1 SENSE</text>
+<text x="180" y="144" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Robot sends data</text>
+<text x="180" y="168" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">laser → /&lt;robot&gt;/scan</text>
+<text x="180" y="188" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">wheels → /&lt;robot&gt;/odom</text>
+<text x="180" y="208" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">simulated or stand-in robot</text>
+<rect x="640" y="96" width="280" height="160" rx="6" fill="#FFFFFF"/>
+<rect x="640" y="96" width="280" height="160" rx="6" fill="#D6E6FB" stroke="#1F5BC4" stroke-width="1.6"/>
+<rect x="648" y="104" width="72" height="16" rx="2" fill="none" stroke="#1F5BC4" stroke-width="0.8"/><text x="684" y="116" fill="#1F5BC4" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">2 DECIDE</text>
+<text x="780" y="144" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Agent decides</text>
+<text x="780" y="168" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">simple_agent: 10 each second</text>
+<text x="780" y="188" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">no fresh scan: stop</text>
+<text x="780" y="208" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">object &lt; 0.6 m: turn</text>
+<text x="780" y="228" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">path clear: go forward</text>
+<rect x="340" y="352" width="280" height="120" rx="6" fill="#FFFFFF"/>
+<rect x="340" y="352" width="280" height="120" rx="6" fill="#FFFFFF" stroke="#0E1830" stroke-width="1.2"/>
+<rect x="348" y="360" width="52" height="16" rx="2" fill="none" stroke="#33415C" stroke-width="0.8"/><text x="374" y="372" fill="#33415C" font-size="11" font-family="Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">3 ACT</text>
+<text x="480" y="400" fill="#0E1830" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Robot moves</text>
+<text x="480" y="424" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">/&lt;robot&gt;/cmd_vel (Twist)</text>
+<text x="480" y="444" fill="#33415C" font-size="12" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">forward speed, turn speed</text>
+<text x="920" y="40" fill="#0E1830" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-style="italic">Safety 1: the agent stops the robot if the newest</text>
+<text x="920" y="60" fill="#0E1830" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-style="italic">scan is older than SCAN_TIMEOUT (default 1.0 s).</text>
+<text x="448" y="512" fill="#0E1830" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-style="italic">Safety 2: the stand-in robot stops 0.5 s after</text>
+<text x="448" y="532" fill="#0E1830" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-style="italic">the last command (watchdog).</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

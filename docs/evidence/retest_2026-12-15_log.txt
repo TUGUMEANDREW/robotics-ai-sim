@@ -1,0 +1,122 @@
+RE-TEST OF 15 DEC 2026 (end to end, on the laptop, no AWS)
+==========================================================
+Start: 15 Dec 2026, 23:47 EAT. End: 16 Dec 2026, 00:11 EAT.
+Where: Andrew's laptop (Windows 11, WSL 2 Ubuntu-24.04, Docker Desktop 28.3.2; 16 CPU threads, 8 GB for Docker, no graphics card in Docker).
+Code: the project folder as it was on 15 Dec 2026, with no changes during the test.
+Method: one script started each case, measured the result and stopped the containers.
+        The script built the 2 images with no cache first.
+Result: 31 of 31 checks passed.
+
+NOT in this re-test: the run on AWS, a real robot, two computers, GitHub Codespaces,
+                     "terraform apply", the full setup script (scripts/setup_robotics_stack.sh).
+
+The 6 saved test runs of 11 Dec 2026 in tests/ did not change. The re-test recorded 6 new runs.
+Their tables are below. The run folders are not in the project (to keep the count of saved runs at 6).
+
+1. STATIC CHECKS (before the run)
+---------------------------------
+PASS | scripts/check_all.sh | ALL CHECKS PASSED (Python syntax, 2 compose configurations, 6 of 6 logic tests)
+PASS | ShellCheck from its container, level "warning", 9 scripts + docker/sim/start_sim.sh | no messages
+
+2. END-TO-END CHECKS (result | check | measured)
+------------------------------------------------
+PASS | build of the 2 images (no cache) | 103 s
+PASS | arena: starts, odometry of robot1 and robot2 arrives | 
+PASS | arena: browser view answers | HTTP 200 on 127.0.0.1:6080
+PASS | arena: reset_world.sh | 
+PASS | arena: 2 agents drive 2 robots (30 s record) | robot1 2.95 m, robot2 5.04 m
+PASS | arena: laser data | robot1 84 scans, robot2 84 scans in 30 s
+PASS | arena: export (bag, 3 CSV, path.png, summary) | cmd_vel.csv metadata.yaml odom.csv path.png run_20261215_234942_0.mcap scan.csv summary.txt 
+PASS | arena: agent stops, then robot stops | speed 0.2999999999448222 -> 0.0 m/s; log line 'Stop command sent'
+PASS | arena: AGENT2=square_agent with no image build | log line 'Square agent ready'
+PASS | monitor.sh: rqt_graph runs in the view | 
+PASS | look_at.sh robot1 | data: true  
+PASS | stand-in robot: agent3 drives robot3 | commands received: 255, position x=0.30 y=1.68
+PASS | stand-in robot: watchdog (agent3 stopped, robot3 stays) | commands received: 286, position x=-0.30 y=1.69
+PASS | docker-compose.robot-host.yml starts (host network, one computer) | commands received: 273, position x=-0.08 y=1.68
+PASS | restart of sim: world and view come back | HTTP 200
+PASS | wrong WORLD: container stops with a clear error | exited exit=1
+PASS | HEADLESS=1: no view, recording works | HTTP 000; robot1 2.50 m, 63 scans in 20 s
+PASS | diff_drive: starts, odometry of robot1 and robot2 arrives | 
+PASS | diff_drive: browser view answers | HTTP 200 on 127.0.0.1:6080
+PASS | diff_drive: reset_world.sh | 
+PASS | diff_drive: 2 agents drive 2 robots (30 s record) | robot1 6.56 m, robot2 6.89 m
+PASS | diff_drive: export (bag, 3 CSV, path.png, summary) | cmd_vel.csv metadata.yaml odom.csv path.png run_20261215_235542_0.mcap scan.csv summary.txt 
+PASS | sandbox: starts, odometry of robot1 and robot2 arrives | 
+PASS | sandbox: browser view answers | HTTP 200 on 127.0.0.1:6080
+PASS | sandbox: reset_world.sh | 
+PASS | sandbox: 2 agents drive 2 robots (30 s record) | robot1 4.38 m, robot2 7.24 m
+PASS | sandbox: laser data | robot1 121 scans, robot2 121 scans in 30 s
+PASS | sandbox: export (bag, 3 CSV, path.png, summary) | cmd_vel.csv metadata.yaml odom.csv path.png run_20261215_235727_0.mcap scan.csv summary.txt 
+PASS | shapes: world and view | HTTP 200; 9 Gazebo topics of /world/shapes
+PASS | 2-CPU rehearsal arena (60 s) | robot1 3.86 m, robot2 6.33 m, 106 scans
+PASS | 2-CPU rehearsal sandbox (60 s) | robot1 3.02 m, robot2 5.05 m, 85 scans
+
+Notes:
+- "stand-in robot: watchdog": the count of commands stays the same after agent3 stops, and the robot stays in its position.
+- "docker-compose.robot-host.yml starts": the stand-in robot and agent3 ran on the host network of ONE computer.
+  This shows that the file works. It does not show the connection between two computers.
+- "HEADLESS=1": HTTP 000 means that the browser view does not answer. That is the correct result.
+- "2-CPU rehearsal": the sim container had a limit of 2 CPUs, and SCAN_TIMEOUT=3.0.
+
+3. TABLES OF THE 6 NEW RUNS
+---------------------------
+--- arena, default, 30 s
+Test run: run_20261215_234942
+robot   positions  commands  scans  distance_m  nearest_object_m
+robot1        169       284     84        2.95  0.31
+robot2        169       284     84        5.04  0.31
+
+--- arena, HEADLESS=1, 20 s
+Test run: run_20261215_235435
+robot   positions  commands  scans  distance_m  nearest_object_m
+robot1        126       183     63        2.50  0.29
+robot2        126       187     63        3.75  0.29
+
+--- diff_drive, default, 30 s
+Test run: run_20261215_235542
+robot   positions  commands  scans  distance_m  nearest_object_m
+robot1         23       287      0        6.56  no laser
+robot2       1147       288      0        6.89  no laser
+
+--- sandbox, default, 30 s
+Test run: run_20261215_235727
+robot   positions  commands  scans  distance_m  nearest_object_m
+robot1        671       275    121        4.38  0.33
+robot2        671       280    121        7.24  0.11
+
+--- arena, sim limited to 2 CPUs, 60 s
+Test run: run_20261216_000138
+robot   positions  commands  scans  distance_m  nearest_object_m
+robot1        212       567    106        3.86  0.30
+robot2        212       567    106        6.33  0.44
+
+--- sandbox, sim limited to 2 CPUs, 60 s
+Test run: run_20261216_000514
+robot   positions  commands  scans  distance_m  nearest_object_m
+robot1        469       548     85        3.02  0.29
+robot2        469       548     85        5.05  0.10
+
+Laser rate (scans of one robot, divided by the time):
+  arena default     84 scans / 30 s = 2.8 each second
+  sandbox default  121 scans / 30 s = 4.0 each second
+  arena 2 CPUs     106 scans / 60 s = 1.8 each second
+  sandbox 2 CPUs    85 scans / 60 s = 1.4 each second
+
+4. CHANGES AFTER THE RE-TEST, AND THE CHECK OF THEM (16 Dec 2026, 00:07 to 00:11 EAT)
+-------------------------------------------------------------------------------------
+Change 1: sim/models/simple_robot/model.sdf   the comment of the laser now gives the correct values (180 rays, 5 scans each second).
+Change 2: docker/sim/start_sim.sh             the default screen size is now 1280x720 (the same as docker-compose.yml and .env.example).
+Change 3: scripts/check_all.sh                if ShellCheck is not installed, the script runs it from its container.
+
+Check after the changes:
+PASS | scripts/check_all.sh (ShellCheck from the container, Python syntax, compose files, 6 of 6 logic tests) | ALL CHECKS PASSED
+PASS | docker compose build sim | built
+PASS | world arena starts with the new image | odometry arrives; browser view HTTP 200; the agent log counts scans
+PASS | docker compose down | no project containers stay
+
+Honest note: the first run of this check had two errors. scripts/check_all.sh stopped in step 2 with
+"[Errno 2] No such file or directory" (no file name), and "docker compose build sim" stopped with a Docker
+snapshot error ("parent snapshot ... does not exist"). We ran the two commands again two times with no change
+to the files. They passed each time. We did not find the cause. Other programs wrote files in the project
+folder at the same time (the document tools), and this is the probable cause of the first error.

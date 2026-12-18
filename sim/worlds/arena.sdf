@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<!--
+  World "arena": a closed room (6 m x 6 m) with three objects and two robots with lasers.
+  This is our own world file. It is the example for the guide "Add a simulation".
+  To add a robot: copy one <include> block, and give it a new name and position.
+-->
+<sdf version="1.9">
+  <world name="arena">
+
+    <!-- The systems that Gazebo needs: physics, user commands, the 3D scene, and sensors -->
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+
+    <light type="directional" name="sun">
+      <cast_shadows>false</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <direction>-0.4 0.2 -0.9</direction>
+    </light>
+
+    <model name="ground">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry>
+          <material><ambient>0.8 0.8 0.8 1</ambient><diffuse>0.8 0.8 0.8 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Four walls: the room is 6 m x 6 m, the walls are 0.5 m high -->
+    <model name="walls">
+      <static>true</static>
+      <link name="link">
+        <collision name="north_c"><pose>0 3 0.25 0 0 0</pose><geometry><box><size>6.2 0.1 0.5</size></box></geometry></collision>
+        <visual name="north_v"><pose>0 3 0.25 0 0 0</pose><geometry><box><size>6.2 0.1 0.5</size></box></geometry>
+          <material><ambient>0.3 0.3 0.4 1</ambient><diffuse>0.3 0.3 0.4 1</diffuse></material></visual>
+        <collision name="south_c"><pose>0 -3 0.25 0 0 0</pose><geometry><box><size>6.2 0.1 0.5</size></box></geometry></collision>
+        <visual name="south_v"><pose>0 -3 0.25 0 0 0</pose><geometry><box><size>6.2 0.1 0.5</size></box></geometry>
+          <material><ambient>0.3 0.3 0.4 1</ambient><diffuse>0.3 0.3 0.4 1</diffuse></material></visual>
+        <collision name="east_c"><pose>3 0 0.25 0 0 0</pose><geometry><box><size>0.1 6.2 0.5</size></box></geometry></collision>
+        <visual name="east_v"><pose>3 0 0.25 0 0 0</pose><geometry><box><size>0.1 6.2 0.5</size></box></geometry>
+          <material><ambient>0.3 0.3 0.4 1</ambient><diffuse>0.3 0.3 0.4 1</diffuse></material></visual>
+        <collision name="west_c"><pose>-3 0 0.25 0 0 0</pose><geometry><box><size>0.1 6.2 0.5</size></box></geometry></collision>
+        <visual name="west_v"><pose>-3 0 0.25 0 0 0</pose><geometry><box><size>0.1 6.2 0.5</size></box></geometry>
+          <material><ambient>0.3 0.3 0.4 1</ambient><diffuse>0.3 0.3 0.4 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <!-- Three objects that the laser agent must avoid -->
+    <model name="objects">
+      <static>true</static>
+      <link name="link">
+        <collision name="box_c"><pose>1.2 1.2 0.25 0 0 0.5</pose><geometry><box><size>0.6 0.6 0.5</size></box></geometry></collision>
+        <visual name="box_v"><pose>1.2 1.2 0.25 0 0 0.5</pose><geometry><box><size>0.6 0.6 0.5</size></box></geometry>
+          <material><ambient>0.8 0.2 0.2 1</ambient><diffuse>0.8 0.2 0.2 1</diffuse></material></visual>
+        <collision name="post_c"><pose>-1.0 1.5 0.25 0 0 0</pose><geometry><cylinder><radius>0.25</radius><length>0.5</length></cylinder></geometry></collision>
+        <visual name="post_v"><pose>-1.0 1.5 0.25 0 0 0</pose><geometry><cylinder><radius>0.25</radius><length>0.5</length></cylinder></geometry>
+          <material><ambient>0.2 0.6 0.2 1</ambient><diffuse>0.2 0.6 0.2 1</diffuse></material></visual>
+        <collision name="bar_c"><pose>1.5 -1.5 0.25 0 0 -0.4</pose><geometry><box><size>1.2 0.2 0.5</size></box></geometry></collision>
+        <visual name="bar_v"><pose>1.5 -1.5 0.25 0 0 -0.4</pose><geometry><box><size>1.2 0.2 0.5</size></box></geometry>
+          <material><ambient>0.2 0.3 0.8 1</ambient><diffuse>0.2 0.3 0.8 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <!-- The robots. The same model file two times, with different names and positions. -->
+    <include>
+      <uri>model://simple_robot</uri>
+      <name>robot1</name>
+      <pose>-2.0 -0.5 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://simple_robot</uri>
+      <name>robot2</name>
+      <pose>-1.5 -2.0 0 0 0 0</pose>
+    </include>
+
+  </world>
+</sdf>

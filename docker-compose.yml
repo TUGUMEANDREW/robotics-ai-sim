@@ -1,0 +1,90 @@
+# OneModel Robotics AI Simulation - all parts of the system.
+# Start:  docker compose up -d --build      Stop: docker compose down
+# Settings come from the file .env (copy .env.example to .env).
+name: robotics-ai-sim
+
+# Settings that all ROS 2 containers share (the interface contract, see README.md)
+x-ros-env: &ros-env
+  ROS_DOMAIN_ID: "30"                     # all our containers use the same ROS 2 "channel group"
+  FASTDDS_BUILTIN_TRANSPORTS: "UDPv4"     # ROS 2 messages go through the network, not shared memory
+  CMD_TYPE: ${CMD_TYPE:-auto}
+  PYTHONUNBUFFERED: "1"                   # show the Python log lines at once
+  PYTHONDONTWRITEBYTECODE: "1"            # no __pycache__ folders (owned by root) in the project folders
+
+# One image for the agents and the stand-in robot.
+# The folders are also mounted, so a new or changed agent file works without a rebuild.
+x-agent-image: &agent-image
+  build:
+    context: .
+    dockerfile: docker/agent/Dockerfile
+  image: robotics-agent:latest
+  restart: unless-stopped
+  volumes:
+    - ./agents:/agents:ro
+    - ./stand_in_robot:/stand_in_robot:ro
+
+services:
+  # Simulation + browser view
+  sim:
+    build:
+      context: .
+      dockerfile: docker/sim/Dockerfile
+    image: robotics-sim:latest
+    environment:
+      <<: *ros-env
+      WORLD: ${WORLD:-diff_drive}
+      VNC_PASSWORD: ${VNC_PASSWORD:-change-me}
+      SCREEN_SIZE: ${SCREEN_SIZE:-1280x720}
+      HEADLESS: ${HEADLESS:-0}
+      SPAWN_DELAY: ${SPAWN_DELAY:-10}
+    ports:
+      # Only this computer can open the browser view (127.0.0.1). See VIEW_BIND in .env.example.
+      - "${VIEW_BIND:-127.0.0.1}:6080:6080"
+    shm_size: "1gb"
+    volumes:
+      - ./sim:/sim
+      - ./scripts:/scripts:ro
+      - ./tests:/tests
+
+  # AI agent 1 drives robot1
+  agent1:
+    <<: *agent-image
+    depends_on:
+      - sim
+    environment:
+      <<: *ros-env
+      ROBOT_NAME: robot1
+      SCAN_TIMEOUT: ${SCAN_TIMEOUT:-1.0}
+    command: python3 /agents/${AGENT1:-circle_agent}.py
+
+  # AI agent 2 drives robot2
+  agent2:
+    <<: *agent-image
+    depends_on:
+      - sim
+    environment:
+      <<: *ros-env
+      ROBOT_NAME: robot2
+      SCAN_TIMEOUT: ${SCAN_TIMEOUT:-1.0}
+    command: python3 /agents/${AGENT2:-circle_agent}.py
+
+  # Stand-in robot: acts like the driver of a real robot.
+  # Start with: docker compose --profile robot up -d
+  stand_in_robot:
+    <<: *agent-image
+    profiles: ["robot"]
+    environment:
+      <<: *ros-env
+      ROBOT_NAME: robot3
+    command: python3 /stand_in_robot/fake_robot.py
+
+  # AI agent 3 drives the stand-in robot. It is the same program as agent 1.
+  agent3:
+    <<: *agent-image
+    profiles: ["robot"]
+    depends_on:
+      - stand_in_robot
+    environment:
+      <<: *ros-env
+      ROBOT_NAME: robot3
+    command: python3 /agents/simple_agent.py
