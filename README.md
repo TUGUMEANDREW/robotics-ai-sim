@@ -35,6 +35,7 @@ A Docker-based test area for robot AI. One command starts a 3D world (Gazebo), v
 
 | Tool | Version | Use |
 | --- | --- | --- |
+| Ubuntu | 24.04 LTS | Operating system: inside the containers, on the cloud computer, and in WSL 2 on Windows |
 | ROS 2 | Jazzy | Messages between agents and robots |
 | Gazebo | Harmonic (gz-sim 8) | 3D world and physics |
 | Docker and Docker Compose | 24+ and v2 | One container for each part |

@@ -141,7 +141,7 @@ flowchart LR
 | TurtleBot3 models (Nav2 minimal simulation) | A model of a real robot, with a laser | A standard robot for education | Free |
 | Python 3.12 | Language of the agents and the stand-in robot | The group knows Python | Free |
 | noVNC + Xvfb + x11vnc | Browser view | One tool for the laptop and the cloud. Interactive. No extra software for the viewer. | Free |
-| WSL2 + Ubuntu 24.04 | Linux on the Windows laptops | Docker and the scripts need Linux | Free |
+| Ubuntu 24.04 | Operating system: inside the containers, on the cloud computer, and in WSL2 on the Windows laptops | ROS 2 Jazzy is made for Ubuntu 24.04. Docker and the scripts need Linux. | Free |
 | Git + GitHub | Stores and shares the files | Delivers deliverable 1; the cloud computer gets the files from it | Free |
 | AWS EC2 `m7i-flex.large` | Cloud computer | Free tier or credits | Free tier / credits |
 | GitHub Codespaces | Plan B for the cloud | 60 free hours each month, no payment card | Free |
