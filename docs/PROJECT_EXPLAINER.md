@@ -608,11 +608,11 @@ The lecturer said: "Do not allow only the team lead to present." The lecturer al
 
 | Part | Minutes | Topic | Live output and code | Key sentence |
 | --- | --- | --- | --- | --- |
-| 1 | 4 | The brief, the repository and Docker | Demo step 1; `docker-compose.yml` | "One command starts the system." |
-| 2 | 5 | The worlds, the ROS 2 contract and the browser view | Demo steps 2, 5, 4; `docker/sim/start_sim.sh` | "The agent does not know if the robot is real or simulated." |
-| 3 | 5 | The AI agents | Demo steps 3, 7; `agents/robot_interface.py`, `agents/simple_agent.py` | "Different agents use the same interface." |
-| 4 | 5 | The test tools, the data and the code tests | Demo steps 6, 8; `scripts/check_all.sh` | "Each test run gives data." |
-| 5 | 6 | The real-robot path, the cloud run and the status | Demo steps 9, 10, 11; live cloud view; `stand_in_robot/fake_robot.py` | "If the agent stops, the robot stops." |
+| 1 | 5 | The project: the client, the problem, the scope, the tools | Demo step 2 (the live view); `README.md` | "We built a flight simulator for robot software." |
+| 2 | 5 | How the system is built: Docker, the browser view, the ROS 2 contract | Demo steps 1, 5, 4; `docker-compose.yml`, `docker/sim/start_sim.sh` | "One command starts the full system. All parts talk through three ROS 2 topics." |
+| 3 | 5 | The AI agents | Demo steps 3, 7; `agents/simple_agent.py`, `agents/robot_interface.py`, `agents/square_agent.py` | "Different agents use the same interface. A new agent needs no image build." |
+| 4 | 5 | The test tools, the data, the code tests and the worlds | Demo steps 6, 8; `scripts/record_test.sh`, `scripts/check_all.sh` | "Each test run gives data, like an experiment." |
+| 5 | 5 | The real-robot path, the cloud run and the status | Demo steps 9, 10, 11; live cloud view; `stand_in_robot/fake_robot.py` | "The same agent drives a robot outside the simulation. If the agent stops, the robot stops." |
 
 **Each member must be able to:** start the system, open the browser view, read an agent log, and explain the three topics (`scan`, `odom`, `cmd_vel`). The 58 likely questions, with answers, are in `deliverables/Lecturer_FAQ.docx`. To practise, open the presentation preparation pack `presentation/Presentation_Prep_Pack.html` in a web browser. The FAQ and the pack are not in the public GitHub repository. The diagrams for the slides are in `docs/diagrams/`.
 
