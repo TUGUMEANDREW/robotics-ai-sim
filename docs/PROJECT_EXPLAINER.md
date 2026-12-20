@@ -614,7 +614,7 @@ The lecturer said: "Do not allow only the team lead to present." The lecturer al
 | 4 | 5 | The test tools, the data, the code tests and the worlds | Demo steps 6, 8; `scripts/record_test.sh`, `scripts/check_all.sh` | "Each test run gives data, like an experiment." |
 | 5 | 5 | The real-robot path, the cloud run and the status | Demo steps 9, 10, 11; live cloud view; `stand_in_robot/fake_robot.py` | "The same agent drives a robot outside the simulation. If the agent stops, the robot stops." |
 
-**Each member must be able to:** start the system, open the browser view, read an agent log, and explain the three topics (`scan`, `odom`, `cmd_vel`). The 58 likely questions, with answers, are in `deliverables/Lecturer_FAQ.docx`. To practise, open the presentation preparation pack `presentation/Presentation_Prep_Pack.html` in a web browser. The FAQ and the pack are not in the public GitHub repository. The diagrams for the slides are in `docs/diagrams/`.
+**Each member must be able to:** start the system, open the browser view, read an agent log, and explain the three topics (`scan`, `odom`, `cmd_vel`). The 58 likely questions, with answers, are in `deliverables/Lecturer_FAQ.docx`. To practise, open the presentation preparation pack `presentation/Presentation_Prep_Pack.html` in a web browser. The FAQ and the pack are not in the GitHub repository. The repository is private. The diagrams for the slides are in `docs/diagrams/`.
 
 ## 16. One-page summary to remember
 
