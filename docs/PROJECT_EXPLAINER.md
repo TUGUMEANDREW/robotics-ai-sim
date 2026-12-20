@@ -38,9 +38,9 @@
 
 ## 1. The project in one minute
 
-**The project:** our group of 6 data science students got a project brief from the lecturer. The client in the brief is the company OneModel.
+**The project:** our group of 5 data science students got a project brief from the lecturer. The client in the brief is the company OneModel.
 
-**Why it exists:** OneModel makes AI software that controls robots. Before an AI controls a real robot, someone must test it. Tests on real robots are slow and expensive, and they can cause damage.
+**Why it exists:** OneModel makes AI for dexterous robotics: one AI system for robots that do skilled work with their hands, for example robot arms in factories and warehouses (source: the website of OneModel, `onemodelforall.com`, read on 20 Dec 2026). The brief does not name a robot type; our sample robots are small mobile robots. Before an AI controls a real robot, someone must test it. Tests on real robots are slow and expensive, and they can cause damage.
 
 **What we built: a test area on a computer.** It has a virtual world with virtual robots. AI agents (AI programs) drive the robots. People watch the result live in a web browser. The same system runs on a laptop or on a cloud computer. Later, the same agent can drive a real robot, and the agent does not change.
 
