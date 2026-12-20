@@ -32,6 +32,7 @@ A Docker-based test area for robot AI. One command starts a 3D world (Gazebo), v
 | Problem | The client OneModel makes AI for robots that do skilled work with their hands, for example robot arms in factories (source: its website). A robot AI must be tested before it drives a real robot. A real robot is expensive, slow to reset and can break. |
 | Solution | Docker containers start a 3D world, virtual robots and AI agents with one command. All parts use one fixed set of ROS 2 topics (the interface contract). |
 | Result | 2 agents drive 2 robots at the same time. The project has 4 worlds. Each test run gives CSV files and a path picture. A stand-in robot shows that a different robot works with no change to the agent. |
+| Scope | A means to train and to test a robot AI. We do not make a better AI. Simulation only: no robot hardware. Zero cost. Of the 11 lines of the brief, 8 are done and 3 are done in part (see [Project status](#project-status)). |
 
 | Tool | Version | Use |
 | --- | --- | --- |
