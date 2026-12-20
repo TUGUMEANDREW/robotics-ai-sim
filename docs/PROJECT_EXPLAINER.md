@@ -312,7 +312,7 @@ robotics-ai-sim/
 ├── cloud/                     AWS guide, Terraform file
 ├── tests/                     logic tests and test recordings
 ├── docs/                      guides, this explainer, evidence
-└── deliverables/              the report and the FAQ (Word and PDF files; not in the public GitHub repository)
+└── deliverables/              the report and the FAQ (Word and PDF files; not in the GitHub repository)
 ```
 
 **"I want to ... — which file do I open?"**
@@ -670,5 +670,5 @@ mindmap
 | [DELIVERY_CHECKLIST.md](DELIVERY_CHECKLIST.md) | Each requirement, its status and its evidence |
 | [REVIEW_FINDINGS.md](REVIEW_FINDINGS.md) | All review findings and fixes |
 | [PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md), [WORKPLAN.md](WORKPLAN.md) | The plan documents (version 2.0, 2 Dec 2026) |
-| `presentation/Presentation_Prep_Pack.html` | The presentation preparation pack for the group: notes, the six parts, the demo script, questions, flashcards (open it in a web browser). Not in the public GitHub repository. |
+| `presentation/Presentation_Prep_Pack.html` | The presentation preparation pack for the group: notes, the six parts, the demo script, questions, flashcards (open it in a web browser). Not in the GitHub repository. |
 | [docs/diagrams/readme/](diagrams/readme/) | The workflow diagrams of the README, as SVG and PNG files, for slides |
