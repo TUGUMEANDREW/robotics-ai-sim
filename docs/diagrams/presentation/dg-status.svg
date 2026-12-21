@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 548" role="img" aria-labelledby="dg-status-title dg-status-desc" xmlns:c2pa="http://c2pa.org/manifest" width="1720" height="1096">
+<style>text{fill:#0B1320;font-family:'Segoe UI',Arial,Helvetica,sans-serif}
+.dg-line{stroke:#0B1320;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dg-line.dg-dash{stroke-dasharray:6 5}
+.dg-line.dg-flow{stroke:#0B6B63;stroke-width:2.4}
+.dg-line.dg-video{stroke:#8A3B86;stroke-width:2.4}
+.dg-line.dg-stop{stroke:#B3362C;stroke-width:2.4}
+.dg-head{fill:#0B1320} .dg-head.dg-flow{fill:#0B6B63} .dg-head.dg-video{fill:#8A3B86} .dg-head.dg-stop{fill:#B3362C}
+.dg-mask{fill:#FFFFFF;stroke:none}
+.dg-box{fill:#F8FBFF;stroke:#0B1320;stroke-width:1.4}
+.dg-box.dg-focal{fill:#D6EFEA;stroke:#0B6B63;stroke-width:2.4}
+.dg-box.dg-plan{stroke-dasharray:6 5}
+.dg-box.r-agent{fill:#E4E6FB;stroke:#4450C8}
+.dg-box.r-robot{fill:#FBEBCF;stroke:#A8650A}
+.dg-box.r-topic{fill:#D6EFEA;stroke:#0B6B63}
+.dg-box.r-docker{fill:#D2E2F7;stroke:#1F58A6}
+.dg-box.r-user{fill:#F1E1F1;stroke:#8A3B86}
+.dg-set{fill:#0B1320;fill-opacity:.045;stroke:#26344A;stroke-width:1.2}
+.dg-set.r-docker{fill:#D2E2F7;fill-opacity:.45;stroke:#1F58A6}
+.dg-set.dg-plan{stroke-dasharray:6 5}
+.dg-note{fill:#F8FBFF;stroke:#B9CAE2;stroke-width:1}
+.dg-h{font-size:17px;font-weight:700}
+.dg-t{font-size:15px;font-weight:650}
+.dg-s{font-size:13.5px}
+.dg-m{font-size:13px;font-family:Consolas,Menlo,monospace}
+.dg-e{font-size:11.5px;font-weight:700;letter-spacing:.09em;fill:#26344A}
+.dg-l{font-size:13px;font-weight:650}
+.dg-x{font-size:20px;font-weight:700;fill:#1549B0}
+.dg-q{font-size:13.5px;font-style:italic;fill:#26344A}
+.dg-ok{fill:#17693F;font-weight:700} .dg-part{fill:#8F4E00;font-weight:700}
+.dg-open{fill:#5A616B;font-weight:700} .dg-no{fill:#B3362C;font-weight:700}
+.dg-badge{fill:#0B1320;stroke:none} .dg-bn{fill:#FFFFFF;font-size:13px;font-weight:700}
+.dg-dot-ok{fill:#17693F} .dg-dot-part{fill:#8F4E00} .dg-dot-open{fill:none;stroke:#5A616B;stroke-width:2} .dg-dot-stop{fill:#B3362C}
+.dg-ico{fill:none;stroke:#0B1320;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dg-ray{stroke:#0B6B63;stroke-width:1;fill:none;opacity:.75}
+.dg-area{fill:#0B6B63;fill-opacity:.14;stroke:none}
+.dg-area.dg-stop{fill:#B3362C;fill-opacity:.16}
+.dg-trace{stroke:#A8650A;stroke-width:2.6;fill:none;stroke-dasharray:1 6;stroke-linecap:round}
+.dg-wall{stroke:#0B1320;stroke-width:3;fill:none;stroke-linecap:square}
+.dg-robot{fill:#FBEBCF;stroke:#A8650A;stroke-width:1.8}
+.dg-file{fill:#F8FBFF;stroke:#26344A;stroke-width:1.2}
+.dg-hl{fill:#FFE9A8;stroke:none}
+.dg-bar{fill:#D2E2F7;stroke:#1F58A6;stroke-width:1.4}
+.dg-bar.dg-used{fill:#FBEBCF;stroke:#A8650A}
+.dg-axis{stroke:#26344A;stroke-width:1;fill:none}</style>
+<rect width="860" height="548" fill="#FFFFFF"/>
+<title id="dg-status-title">What is done, what is done in part, what is not done?</title>
+<desc id="dg-status-desc">Of the 11 lines of the brief, 8 are done and 3 are done in part. No line is fully open. Open tasks: the saved picture of the cloud run, the Codespaces test (Plan B), the two-computer test, terraform apply and the demo video.</desc>
+<rect x="16" y="16" width="260" height="468" rx="14" class="dg-set"/>
+<circle cx="40" cy="44" r="7" class="dg-dot-ok"/>
+<text x="56" y="49" class="dg-e">DONE</text>
+<text x="260" y="52" class="dg-x" text-anchor="end">8</text>
+<text x="32" y="74" class="dg-s">lines of the brief</text>
+<rect x="300" y="16" width="260" height="468" rx="14" class="dg-set"/>
+<circle cx="324" cy="44" r="7" class="dg-dot-part"/>
+<text x="340" y="49" class="dg-e">IN PART</text>
+<text x="544" y="52" class="dg-x" text-anchor="end">3</text>
+<text x="316" y="74" class="dg-s">lines of the brief</text>
+<rect x="584" y="16" width="260" height="468" rx="14" class="dg-set"/>
+<circle cx="608" cy="44" r="7" class="dg-dot-open"/>
+<text x="624" y="49" class="dg-e">NOT DONE</text>
+<text x="828" y="52" class="dg-x" text-anchor="end">0</text>
+<text x="600" y="74" class="dg-s">lines of the brief</text>
+<circle cx="40" cy="103" r="5" class="dg-dot-ok"/>
+<text x="56" y="108" class="dg-t">Core 1: Docker</text>
+<text x="56" y="128" class="dg-s">one command starts it all</text>
+<circle cx="40" cy="151" r="5" class="dg-dot-ok"/>
+<text x="56" y="156" class="dg-t">Core 2: 2 agents</text>
+<text x="56" y="176" class="dg-s">2 agents drive 2 robots</text>
+<circle cx="40" cy="199" r="5" class="dg-dot-ok"/>
+<text x="56" y="204" class="dg-t">Core 4: 4 worlds</text>
+<text x="56" y="224" class="dg-s">arena is our own world</text>
+<circle cx="40" cy="247" r="5" class="dg-dot-ok"/>
+<text x="56" y="252" class="dg-t">Training and testing</text>
+<text x="56" y="272" class="dg-s">6 runs with CSV files</text>
+<circle cx="40" cy="295" r="5" class="dg-dot-ok"/>
+<text x="56" y="300" class="dg-t">D1: Docker files</text>
+<text x="56" y="320" class="dg-s">on GitHub since 18 Dec 2026</text>
+<circle cx="40" cy="343" r="5" class="dg-dot-ok"/>
+<text x="56" y="348" class="dg-t">D3: add worlds and AI</text>
+<text x="56" y="368" class="dg-s">guide; main steps tested</text>
+<circle cx="40" cy="391" r="5" class="dg-dot-ok"/>
+<text x="56" y="396" class="dg-t">D4: physical robots</text>
+<text x="56" y="416" class="dg-s">guide with test status</text>
+<circle cx="40" cy="439" r="5" class="dg-dot-ok"/>
+<text x="56" y="444" class="dg-t">Terraform (optional)</text>
+<text x="56" y="464" class="dg-s">file only; apply not run</text>
+<circle cx="324" cy="103" r="5" class="dg-dot-part"/>
+<text x="340" y="108" class="dg-t">Core 3: real robots</text>
+<text x="340" y="128" class="dg-s">stand-in robot: tested</text>
+<text x="340" y="148" class="dg-s">2 computers: not tested</text>
+<circle cx="324" cy="175" r="5" class="dg-dot-part"/>
+<text x="340" y="180" class="dg-t">Core 5: browser view</text>
+<text x="340" y="200" class="dg-s">laptop: tested</text>
+<text x="340" y="220" class="dg-s">cloud: seen 18 Dec 2026</text>
+<circle cx="324" cy="247" r="5" class="dg-dot-part"/>
+<text x="340" y="252" class="dg-t">D2: laptop and cloud</text>
+<text x="340" y="272" class="dg-s">laptop: done</text>
+<text x="340" y="292" class="dg-s">cloud run: 18 Dec 2026</text>
+<rect x="600" y="88" width="228" height="1" rx="0" class="dg-note"/>
+<text x="600" y="112" class="dg-e">OPEN TASKS</text>
+<circle cx="608" cy="135" r="5" class="dg-dot-open"/>
+<text x="624" y="140" class="dg-t">Cloud run</text>
+<text x="624" y="160" class="dg-s">save the picture (AWS)</text>
+<circle cx="608" cy="183" r="5" class="dg-dot-open"/>
+<text x="624" y="188" class="dg-t">Codespaces (Plan B)</text>
+<text x="624" y="208" class="dg-s">not tested</text>
+<circle cx="608" cy="231" r="5" class="dg-dot-open"/>
+<text x="624" y="236" class="dg-t">Two-computer test</text>
+<text x="624" y="256" class="dg-s">needs 2 computers</text>
+<circle cx="608" cy="279" r="5" class="dg-dot-open"/>
+<text x="624" y="284" class="dg-t">terraform apply</text>
+<text x="624" y="304" class="dg-s">optional</text>
+<circle cx="608" cy="327" r="5" class="dg-dot-open"/>
+<text x="624" y="332" class="dg-t">Demo video</text>
+<text x="624" y="352" class="dg-s">needs the group</text>
+<text x="600" y="404" class="dg-s">Real robot hardware:</text>
+<text x="600" y="424" class="dg-s">out of scope</text>
+<text x="16" y="512" class="dg-s">Source: docs/DELIVERY_CHECKLIST.md (11 Dec 2026; re-test 15 Dec 2026).</text>
+<text x="16" y="536" class="dg-s">Core = core task of the brief. D = deliverable.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiZjAxZjVhZS01MWU3LTRmYTYtODc1Mi02M2RhOGEzMjY4NDQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLfI7pNj3GCzOSha0X5jAKYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMWMyZTIyZi1lYjBjLTRmNmQtODJlYi0zY2I2MGYxZThhYWNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoyjuFr52rvY8p4vl5vI4l9wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgggoZioapxQtxdNBBaRUC+nEB1ISzLQg+442+NDfKA2uSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOWs1jQcNwtSTUx8hqiySoQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGiNADIuGnd5MdOiYSgpA+KB/6AchXc8lsQKiOYCvC7tZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRLcZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJmMDFmNWFlLTUxZTctNGZhNi04NzUyLTYzZGE4YTMyNjg0NC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmNhMTkzM2VlLWU1ZjctNDAzNC05NjZhLTQ4ZWY2NGFhZDg5N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCChmKhqnFC3F00EFpFQL6cQHUhLMtCD7jjb40N8oDa5KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgglnXo2L6Gsp8CJshCfdYxudTi0sC4w2IzDkIdY2oXd7iiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggV+L4pi8oK53P6ktOA0LmG3IMZY3tn62lc1RVK9Q7LEJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCABamyNaBIlIJ1Oa7Q/30LUE5/BsEVJoft635S0YLANUrTKGjphHzzVVb2FJ7/WTBVUcb4WGfd8q/tIRXB0EH8=</c2pa:manifest></metadata></svg>

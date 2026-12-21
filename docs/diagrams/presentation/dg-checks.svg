@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 548" role="img" aria-labelledby="dg-checks-title dg-checks-desc" xmlns:c2pa="http://c2pa.org/manifest" width="1720" height="1096">
+<style>text{fill:#0B1320;font-family:'Segoe UI',Arial,Helvetica,sans-serif}
+.dg-line{stroke:#0B1320;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dg-line.dg-dash{stroke-dasharray:6 5}
+.dg-line.dg-flow{stroke:#0B6B63;stroke-width:2.4}
+.dg-line.dg-video{stroke:#8A3B86;stroke-width:2.4}
+.dg-line.dg-stop{stroke:#B3362C;stroke-width:2.4}
+.dg-head{fill:#0B1320} .dg-head.dg-flow{fill:#0B6B63} .dg-head.dg-video{fill:#8A3B86} .dg-head.dg-stop{fill:#B3362C}
+.dg-mask{fill:#FFFFFF;stroke:none}
+.dg-box{fill:#F8FBFF;stroke:#0B1320;stroke-width:1.4}
+.dg-box.dg-focal{fill:#D6EFEA;stroke:#0B6B63;stroke-width:2.4}
+.dg-box.dg-plan{stroke-dasharray:6 5}
+.dg-box.r-agent{fill:#E4E6FB;stroke:#4450C8}
+.dg-box.r-robot{fill:#FBEBCF;stroke:#A8650A}
+.dg-box.r-topic{fill:#D6EFEA;stroke:#0B6B63}
+.dg-box.r-docker{fill:#D2E2F7;stroke:#1F58A6}
+.dg-box.r-user{fill:#F1E1F1;stroke:#8A3B86}
+.dg-set{fill:#0B1320;fill-opacity:.045;stroke:#26344A;stroke-width:1.2}
+.dg-set.r-docker{fill:#D2E2F7;fill-opacity:.45;stroke:#1F58A6}
+.dg-set.dg-plan{stroke-dasharray:6 5}
+.dg-note{fill:#F8FBFF;stroke:#B9CAE2;stroke-width:1}
+.dg-h{font-size:17px;font-weight:700}
+.dg-t{font-size:15px;font-weight:650}
+.dg-s{font-size:13.5px}
+.dg-m{font-size:13px;font-family:Consolas,Menlo,monospace}
+.dg-e{font-size:11.5px;font-weight:700;letter-spacing:.09em;fill:#26344A}
+.dg-l{font-size:13px;font-weight:650}
+.dg-x{font-size:20px;font-weight:700;fill:#1549B0}
+.dg-q{font-size:13.5px;font-style:italic;fill:#26344A}
+.dg-ok{fill:#17693F;font-weight:700} .dg-part{fill:#8F4E00;font-weight:700}
+.dg-open{fill:#5A616B;font-weight:700} .dg-no{fill:#B3362C;font-weight:700}
+.dg-badge{fill:#0B1320;stroke:none} .dg-bn{fill:#FFFFFF;font-size:13px;font-weight:700}
+.dg-dot-ok{fill:#17693F} .dg-dot-part{fill:#8F4E00} .dg-dot-open{fill:none;stroke:#5A616B;stroke-width:2} .dg-dot-stop{fill:#B3362C}
+.dg-ico{fill:none;stroke:#0B1320;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dg-ray{stroke:#0B6B63;stroke-width:1;fill:none;opacity:.75}
+.dg-area{fill:#0B6B63;fill-opacity:.14;stroke:none}
+.dg-area.dg-stop{fill:#B3362C;fill-opacity:.16}
+.dg-trace{stroke:#A8650A;stroke-width:2.6;fill:none;stroke-dasharray:1 6;stroke-linecap:round}
+.dg-wall{stroke:#0B1320;stroke-width:3;fill:none;stroke-linecap:square}
+.dg-robot{fill:#FBEBCF;stroke:#A8650A;stroke-width:1.8}
+.dg-file{fill:#F8FBFF;stroke:#26344A;stroke-width:1.2}
+.dg-hl{fill:#FFE9A8;stroke:none}
+.dg-bar{fill:#D2E2F7;stroke:#1F58A6;stroke-width:1.4}
+.dg-bar.dg-used{fill:#FBEBCF;stroke:#A8650A}
+.dg-axis{stroke:#26344A;stroke-width:1;fill:none}</style>
+<rect width="860" height="548" fill="#FFFFFF"/>
+<title id="dg-checks-title">What does check_all.sh check?</title>
+<desc id="dg-checks-desc">scripts/check_all.sh runs 4 checks in order: shell scripts with ShellCheck, Python syntax, the 2 Compose configurations, and 6 logic tests in tests/offline/run_agent_tests.py. The last line is ALL CHECKS PASSED.</desc>
+<defs><marker id="dg-checks-h-line" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" class="dg-head"/></marker></defs>
+<rect x="400" y="128" width="444" height="372" rx="6" class="dg-file"/>
+<path d="M356 356 L400 356" class="dg-line" marker-end="url(#dg-checks-h-line)"/>
+<path d="M208 392 L208 424" class="dg-line" marker-end="url(#dg-checks-h-line)"/>
+<path d="M208 296 L208 320" class="dg-line" marker-end="url(#dg-checks-h-line)"/>
+<path d="M208 200 L208 224" class="dg-line" marker-end="url(#dg-checks-h-line)"/>
+<path d="M208 104 L208 128" class="dg-line" marker-end="url(#dg-checks-h-line)"/>
+<rect x="56" y="32" width="300" height="72" rx="10" class="dg-box"/>
+<rect x="56" y="128" width="300" height="72" rx="10" class="dg-box"/>
+<rect x="56" y="224" width="300" height="72" rx="10" class="dg-box"/>
+<rect x="56" y="320" width="300" height="72" rx="10" class="dg-box"/>
+<rect x="56" y="424" width="300" height="56" rx="10" class="dg-box dg-focal"/>
+<text x="80" y="52" class="dg-t">Shell scripts</text>
+<text x="80" y="72" class="dg-m">shellcheck -S warning</text>
+<text x="80" y="92" class="dg-s">scripts/*.sh and start_sim.sh</text>
+<circle cx="56" cy="32" r="13" class="dg-badge"/>
+<text x="56" y="36" class="dg-bn" text-anchor="middle">1</text>
+<text x="80" y="148" class="dg-t">Python syntax</text>
+<text x="80" y="168" class="dg-m">python3 -m py_compile</text>
+<text x="80" y="188" class="dg-s">all .py files of the project</text>
+<circle cx="56" cy="128" r="13" class="dg-badge"/>
+<text x="56" y="132" class="dg-bn" text-anchor="middle">2</text>
+<text x="80" y="244" class="dg-t">Compose files</text>
+<text x="80" y="264" class="dg-m">docker compose config</text>
+<text x="80" y="284" class="dg-s">also with the robot-host file</text>
+<circle cx="56" cy="224" r="13" class="dg-badge"/>
+<text x="56" y="228" class="dg-bn" text-anchor="middle">3</text>
+<text x="80" y="340" class="dg-t">Agent logic tests</text>
+<text x="80" y="360" class="dg-m">run_agent_tests.py</text>
+<text x="80" y="380" class="dg-s">no ROS 2, no Docker, 6 tests</text>
+<circle cx="56" cy="320" r="13" class="dg-badge"/>
+<text x="56" y="324" class="dg-bn" text-anchor="middle">4</text>
+<text x="68" y="448" class="dg-m">ALL CHECKS PASSED</text>
+<text x="68" y="468" class="dg-s">the last line: all 4 checks passed</text>
+<text x="400" y="40" class="dg-s">Run it in the Ubuntu terminal, in the project folder.</text>
+<text x="400" y="60" class="dg-s">No simulation is necessary. The first failure</text>
+<text x="400" y="80" class="dg-s">stops the script (set -euo pipefail).</text>
+<text x="416" y="156" class="dg-m">tests/offline/run_agent_tests.py</text>
+<text x="416" y="184" class="dg-s">1</text>
+<text x="436" y="184" class="dg-m">test_agent_finds_the_command_type('twist')</text>
+<text x="436" y="204" class="dg-s">robot uses Twist: the agent finds it</text>
+<text x="416" y="232" class="dg-s">2</text>
+<text x="436" y="232" class="dg-m">test_agent_finds_the_command_type('stamped')</text>
+<text x="436" y="252" class="dg-s">robot uses TwistStamped: the agent finds it</text>
+<text x="416" y="280" class="dg-s">3</text>
+<text x="436" y="280" class="dg-m">test_robot_stops_without_commands</text>
+<text x="436" y="300" class="dg-s">watchdog: robot stops 0.5 s after the last command</text>
+<text x="416" y="328" class="dg-s">4</text>
+<text x="436" y="328" class="dg-m">test_agent_stops_without_laser_data</text>
+<text x="436" y="348" class="dg-s">simple_agent moves only with fresh laser data</text>
+<text x="416" y="376" class="dg-s">5</text>
+<text x="436" y="376" class="dg-m">test_agent_uses_twist_if_no_robot_appears</text>
+<text x="436" y="396" class="dg-s">no robot: wait CMD_TYPE_WAIT s, then use Twist</text>
+<text x="416" y="424" class="dg-s">6</text>
+<text x="436" y="424" class="dg-m">test_agent_stops_the_robot_when_it_ends</text>
+<text x="436" y="444" class="dg-s">agent end: the last command is stop</text>
+<text x="436" y="480" class="dg-m">ALL TESTS PASSED</text>
+<text x="16" y="528" class="dg-q">Like the data tests of a pipeline: all must pass before you publish.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5OWViZDNlMC0zZTg1LTQxY2UtOTZiZi1lZDIyMjYxZTZhNzcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKp61qNb5KTnjrINeoED6kcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkOGVmODJkYi00ZDQ0LTQ4OTctYWMzNi0zOTRiMjI3MjI0ZjJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNovPQIfklxqtNX4U7GSII3wwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg6HM1L5kkDCy6VB8+zYpOFuSkZcA7eJKwD+PvhM35E2SkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaC8GEUNQ2l5aZ2LsiDeasBsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIX9vZ/M1RbhFwFGJc/AyoO4U3igLy0OLis/zGBkwm+ZZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRJ4Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk5ZWJkM2UwLTNlODUtNDFjZS05NmJmLWVkMjIyNjFlNmE3Ny9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjA2NjBiMGQxLWEyMzItNDYxNC05OTYyLTI3NmIwZDI3OTRlNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDoczUvmSQMLLpUHz7Nik4W5KRlwDt4krAP4++EzfkTZKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbL1Nur1gi/AFtmRUJrvDA76pBNYAK923Jmg+awFJl5iiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg+ebokOTfL9cInASGNUYH0KZZJYvC0n6xYyemmhtHMp10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOCBvsx5mEVRy1i4raascSRDelmXyNI6v/CYAUEJebxaKP3iWOPgbnjNSx9H+TxL0/zt0p4FwtJl3S5yiyx1+h0=</c2pa:manifest></metadata></svg>

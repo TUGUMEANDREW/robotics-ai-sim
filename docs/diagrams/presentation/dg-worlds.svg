@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 556" role="img" aria-labelledby="dg-worlds-title dg-worlds-desc" xmlns:c2pa="http://c2pa.org/manifest" width="1720" height="1112">
+<style>text{fill:#0B1320;font-family:'Segoe UI',Arial,Helvetica,sans-serif}
+.dg-line{stroke:#0B1320;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dg-line.dg-dash{stroke-dasharray:6 5}
+.dg-line.dg-flow{stroke:#0B6B63;stroke-width:2.4}
+.dg-line.dg-video{stroke:#8A3B86;stroke-width:2.4}
+.dg-line.dg-stop{stroke:#B3362C;stroke-width:2.4}
+.dg-head{fill:#0B1320} .dg-head.dg-flow{fill:#0B6B63} .dg-head.dg-video{fill:#8A3B86} .dg-head.dg-stop{fill:#B3362C}
+.dg-mask{fill:#FFFFFF;stroke:none}
+.dg-box{fill:#F8FBFF;stroke:#0B1320;stroke-width:1.4}
+.dg-box.dg-focal{fill:#D6EFEA;stroke:#0B6B63;stroke-width:2.4}
+.dg-box.dg-plan{stroke-dasharray:6 5}
+.dg-box.r-agent{fill:#E4E6FB;stroke:#4450C8}
+.dg-box.r-robot{fill:#FBEBCF;stroke:#A8650A}
+.dg-box.r-topic{fill:#D6EFEA;stroke:#0B6B63}
+.dg-box.r-docker{fill:#D2E2F7;stroke:#1F58A6}
+.dg-box.r-user{fill:#F1E1F1;stroke:#8A3B86}
+.dg-set{fill:#0B1320;fill-opacity:.045;stroke:#26344A;stroke-width:1.2}
+.dg-set.r-docker{fill:#D2E2F7;fill-opacity:.45;stroke:#1F58A6}
+.dg-set.dg-plan{stroke-dasharray:6 5}
+.dg-note{fill:#F8FBFF;stroke:#B9CAE2;stroke-width:1}
+.dg-h{font-size:17px;font-weight:700}
+.dg-t{font-size:15px;font-weight:650}
+.dg-s{font-size:13.5px}
+.dg-m{font-size:13px;font-family:Consolas,Menlo,monospace}
+.dg-e{font-size:11.5px;font-weight:700;letter-spacing:.09em;fill:#26344A}
+.dg-l{font-size:13px;font-weight:650}
+.dg-x{font-size:20px;font-weight:700;fill:#1549B0}
+.dg-q{font-size:13.5px;font-style:italic;fill:#26344A}
+.dg-ok{fill:#17693F;font-weight:700} .dg-part{fill:#8F4E00;font-weight:700}
+.dg-open{fill:#5A616B;font-weight:700} .dg-no{fill:#B3362C;font-weight:700}
+.dg-badge{fill:#0B1320;stroke:none} .dg-bn{fill:#FFFFFF;font-size:13px;font-weight:700}
+.dg-dot-ok{fill:#17693F} .dg-dot-part{fill:#8F4E00} .dg-dot-open{fill:none;stroke:#5A616B;stroke-width:2} .dg-dot-stop{fill:#B3362C}
+.dg-ico{fill:none;stroke:#0B1320;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dg-ray{stroke:#0B6B63;stroke-width:1;fill:none;opacity:.75}
+.dg-area{fill:#0B6B63;fill-opacity:.14;stroke:none}
+.dg-area.dg-stop{fill:#B3362C;fill-opacity:.16}
+.dg-trace{stroke:#A8650A;stroke-width:2.6;fill:none;stroke-dasharray:1 6;stroke-linecap:round}
+.dg-wall{stroke:#0B1320;stroke-width:3;fill:none;stroke-linecap:square}
+.dg-robot{fill:#FBEBCF;stroke:#A8650A;stroke-width:1.8}
+.dg-file{fill:#F8FBFF;stroke:#26344A;stroke-width:1.2}
+.dg-hl{fill:#FFE9A8;stroke:none}
+.dg-bar{fill:#D2E2F7;stroke:#1F58A6;stroke-width:1.4}
+.dg-bar.dg-used{fill:#FBEBCF;stroke:#A8650A}
+.dg-axis{stroke:#26344A;stroke-width:1;fill:none}</style>
+<rect width="860" height="556" fill="#FFFFFF"/>
+<title id="dg-worlds-title">Which world do I choose?</title>
+<desc id="dg-worlds-desc">Four worlds. arena: our own room with 2 robots with a laser; the default. diff_drive: 2 vehicles with no laser; the lightest. sandbox: the TurtleBot3 world with 2 robots with a laser. shapes: no robots; only a test of the browser view. The setting WORLD in .env selects the world.</desc>
+<rect x="16" y="16" width="188" height="432" rx="14" class="dg-set"/>
+<text x="32" y="48" class="dg-m">arena</text>
+<text x="32" y="70" class="dg-s">ours; the default</text>
+<text x="32" y="276" class="dg-s">2 robots + laser</text>
+<text x="32" y="304" class="dg-t">Agents that fit:</text>
+<text x="32" y="328" class="dg-m">simple_agent.py</text>
+<text x="32" y="348" class="dg-m">circle_agent.py</text>
+<rect x="32" y="384" width="156" height="44" rx="10" class="dg-box r-docker"/>
+<text x="110.0" y="410.7" class="dg-m" text-anchor="middle">WORLD=arena</text>
+<rect x="228" y="16" width="188" height="432" rx="14" class="dg-set"/>
+<text x="244" y="48" class="dg-m">diff_drive</text>
+<text x="244" y="70" class="dg-s">the lightest</text>
+<text x="244" y="276" class="dg-s">2 vehicles, no laser</text>
+<text x="244" y="304" class="dg-t">Agents that fit:</text>
+<text x="244" y="328" class="dg-m">circle_agent.py</text>
+<text x="244" y="348" class="dg-m">square_agent.py</text>
+<rect x="244" y="384" width="156" height="44" rx="10" class="dg-box"/>
+<text x="322.0" y="410.7" class="dg-m" text-anchor="middle">WORLD=diff_drive</text>
+<rect x="440" y="16" width="188" height="432" rx="14" class="dg-set"/>
+<text x="456" y="48" class="dg-m">sandbox</text>
+<text x="456" y="70" class="dg-s">the TurtleBot3 world</text>
+<text x="456" y="276" class="dg-s">2 TurtleBot3 + laser</text>
+<text x="456" y="304" class="dg-t">Agents that fit:</text>
+<text x="456" y="328" class="dg-m">simple_agent.py</text>
+<text x="456" y="348" class="dg-m">circle_agent.py</text>
+<rect x="456" y="384" width="156" height="44" rx="10" class="dg-box"/>
+<text x="534.0" y="410.7" class="dg-m" text-anchor="middle">WORLD=sandbox</text>
+<rect x="652" y="16" width="188" height="432" rx="14" class="dg-set"/>
+<text x="668" y="48" class="dg-m">shapes</text>
+<text x="668" y="70" class="dg-s">view test only</text>
+<text x="668" y="276" class="dg-s">no robots</text>
+<text x="668" y="304" class="dg-t">Agents that fit:</text>
+<text x="668" y="328" class="dg-s dg-open">none</text>
+<rect x="668" y="384" width="156" height="44" rx="10" class="dg-box"/>
+<text x="746.0" y="410.7" class="dg-m" text-anchor="middle">WORLD=shapes</text>
+<path d="M38 236 L182 236 L182 92 L38 92 Z" class="dg-wall"/>
+<path d="M135.9 145 L148.6 138.1 L141.7 125.4 L129 132.3 Z" class="dg-wall"/>
+<path d="M131.8 196.6 L158.3 207.8 L160.2 203.4 L133.7 192.2 Z" class="dg-wall"/>
+<circle cx="86" cy="128" r="6" class="dg-wall"/>
+<g transform="translate(62 176) rotate(0)"><rect x="-8" y="-6" width="16" height="12" rx="4" class="dg-robot"/><path d="M-2 -9 L5.2 -9" class="dg-wall"/><path d="M-2 9 L5.2 9" class="dg-wall"/><circle cx="4" cy="0" r="3" class="dg-robot"/><path d="M-1 -2.6 L5 0 L-1 2.6" class="dg-line"/></g>
+<g transform="translate(74 212) rotate(0)"><rect x="-8" y="-6" width="16" height="12" rx="4" class="dg-robot"/><path d="M-2 -9 L5.2 -9" class="dg-wall"/><path d="M-2 9 L5.2 9" class="dg-wall"/><circle cx="4" cy="0" r="3" class="dg-robot"/><path d="M-1 -2.6 L5 0 L-1 2.6" class="dg-line"/></g>
+<path d="M248 100 L248 236" class="dg-axis"/>
+<path d="M248 100 L392 100" class="dg-axis"/>
+<path d="M284 100 L284 236" class="dg-axis"/>
+<path d="M248 134 L392 134" class="dg-axis"/>
+<path d="M320 100 L320 236" class="dg-axis"/>
+<path d="M248 168 L392 168" class="dg-axis"/>
+<path d="M356 100 L356 236" class="dg-axis"/>
+<path d="M248 202 L392 202" class="dg-axis"/>
+<path d="M392 100 L392 236" class="dg-axis"/>
+<path d="M248 236 L392 236" class="dg-axis"/>
+<g transform="translate(286 140) rotate(0)"><rect x="-22" y="-13" width="44" height="26" rx="4" class="dg-robot"/><path d="M-5.5 -16 L14.3 -16" class="dg-wall"/><path d="M-5.5 16 L14.3 16" class="dg-wall"/><path d="M13 -5.7 L19 0 L13 5.7" class="dg-line"/></g>
+<g transform="translate(352 200) rotate(0)"><rect x="-22" y="-13" width="44" height="26" rx="4" class="dg-robot"/><path d="M-5.5 -16 L14.3 -16" class="dg-wall"/><path d="M-5.5 16 L14.3 16" class="dg-wall"/><path d="M13 -5.7 L19 0 L13 5.7" class="dg-line"/></g>
+<rect x="238.6" y="237" width="166.8" height="20" rx="4" class="dg-mask"/>
+<text x="322" y="252" class="dg-s" text-anchor="middle">open ground, no walls</text>
+<path d="M598 164 L566 108.6 L502 108.6 L470 164 L502 219.4 L566 219.4 Z" class="dg-wall"/>
+<rect x="591" y="157" width="14" height="14" rx="2" class="dg-wall"/>
+<rect x="559" y="101.6" width="14" height="14" rx="2" class="dg-wall"/>
+<rect x="495" y="101.6" width="14" height="14" rx="2" class="dg-wall"/>
+<rect x="463" y="157" width="14" height="14" rx="2" class="dg-wall"/>
+<rect x="495" y="212.4" width="14" height="14" rx="2" class="dg-wall"/>
+<rect x="559" y="212.4" width="14" height="14" rx="2" class="dg-wall"/>
+<circle cx="512" cy="142" r="3" class="dg-wall"/>
+<circle cx="512" cy="164" r="3" class="dg-wall"/>
+<circle cx="512" cy="186" r="3" class="dg-wall"/>
+<circle cx="534" cy="142" r="3" class="dg-wall"/>
+<circle cx="534" cy="164" r="3" class="dg-wall"/>
+<circle cx="534" cy="186" r="3" class="dg-wall"/>
+<circle cx="556" cy="142" r="3" class="dg-wall"/>
+<circle cx="556" cy="164" r="3" class="dg-wall"/>
+<circle cx="556" cy="186" r="3" class="dg-wall"/>
+<g transform="translate(498 175) rotate(0)"><rect x="-7" y="-6" width="14" height="12" rx="4" class="dg-robot"/><path d="M-1.7 -9 L4.5 -9" class="dg-wall"/><path d="M-1.7 9 L4.5 9" class="dg-wall"/><circle cx="3.5" cy="0" r="3" class="dg-robot"/><path d="M-2 -2.6 L4 0 L-2 2.6" class="dg-line"/></g>
+<g transform="translate(498 153) rotate(0)"><rect x="-7" y="-6" width="14" height="12" rx="4" class="dg-robot"/><path d="M-1.7 -9 L4.5 -9" class="dg-wall"/><path d="M-1.7 9 L4.5 9" class="dg-wall"/><circle cx="3.5" cy="0" r="3" class="dg-robot"/><path d="M-2 -2.6 L4 0 L-2 2.6" class="dg-line"/></g>
+<rect x="465.7" y="237" width="136.5" height="20" rx="4" class="dg-mask"/>
+<text x="534" y="252" class="dg-s" text-anchor="middle">robots after 10 s</text>
+<rect x="676" y="148" width="40" height="40" rx="2" class="dg-wall"/>
+<circle cx="752" cy="168" r="20" class="dg-wall"/>
+<path d="M792 152 L792 188 M824 152 L824 188" class="dg-wall"/><ellipse cx="808" cy="152" rx="16" ry="6" class="dg-wall"/><path d="M792 188 A16 6 0 0 0 824 188" class="dg-wall"/>
+<rect x="700.4" y="221" width="91.2" height="20" rx="4" class="dg-mask"/>
+<text x="746" y="236" class="dg-s" text-anchor="middle">shapes only</text>
+<text x="16" y="480" class="dg-s">To change the world: set WORLD= in .env, then type docker compose up -d. No image build.</text>
+<text x="16" y="504" class="dg-s">diff_drive has no laser: simple_agent.py stops its robot there (no laser data).</text>
+<text x="16" y="536" class="dg-q">Like test datasets of different sizes: the same pipeline runs on each one.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2Y2M1ZTYzMi0xZTU0LTQ0YmQtOGE3Mi0zYjc1NjAxYWQ4MjAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaL60/SLSPwF2ovaBDQlH834AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxOTIwOTc1My04Y2Q1LTQwNzItOGI3NC1lZjg3NTRhODFjZDVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoANR4ASb7LmSDZ1t7NqRtcgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggnoiAFOCz/8vn72KkORCHRmIkWB536raKoC0AjTg6pgekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDtBI0+LZ1Mnd9zR4VTGJgEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILAnOaftyoiNKV3Dc5DW/9IHQgUA/EkRm71caO+6BkE/ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRyqZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjZjYzVlNjMyLTFlNTQtNDRiZC04YTcyLTNiNzU2MDFhZDgyMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNlZDcxZjVlLTdiMTctNDM0OC05ZTExLTQzYzc0OTg5MjA4NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCeiIAU4LP/y+fvYqQ5EIdGYiRYHnfqtoqgLQCNODqmB6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggooqpvNFI+PNEQDTVawUw5sTySEsTsKxpuP0Z7KJyQXKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggaQpF+4q33ScbX8Y5/YUPEzu+mtTYTGe4sV3b1UXbypl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKVM2DPzT1HVdsHiCi44a6ApJsP0tST6ed8f4yaa3I0ud/aqgpQifxJO7YI9v0aBU6g6NVP7Ts7kTscNegqO8rg=</c2pa:manifest></metadata></svg>

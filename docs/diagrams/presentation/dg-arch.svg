@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 584" role="img" aria-labelledby="dg-arch-title dg-arch-desc" xmlns:c2pa="http://c2pa.org/manifest" width="1720" height="1168">
+<style>text{fill:#0B1320;font-family:'Segoe UI',Arial,Helvetica,sans-serif}
+.dg-line{stroke:#0B1320;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dg-line.dg-dash{stroke-dasharray:6 5}
+.dg-line.dg-flow{stroke:#0B6B63;stroke-width:2.4}
+.dg-line.dg-video{stroke:#8A3B86;stroke-width:2.4}
+.dg-line.dg-stop{stroke:#B3362C;stroke-width:2.4}
+.dg-head{fill:#0B1320} .dg-head.dg-flow{fill:#0B6B63} .dg-head.dg-video{fill:#8A3B86} .dg-head.dg-stop{fill:#B3362C}
+.dg-mask{fill:#FFFFFF;stroke:none}
+.dg-box{fill:#F8FBFF;stroke:#0B1320;stroke-width:1.4}
+.dg-box.dg-focal{fill:#D6EFEA;stroke:#0B6B63;stroke-width:2.4}
+.dg-box.dg-plan{stroke-dasharray:6 5}
+.dg-box.r-agent{fill:#E4E6FB;stroke:#4450C8}
+.dg-box.r-robot{fill:#FBEBCF;stroke:#A8650A}
+.dg-box.r-topic{fill:#D6EFEA;stroke:#0B6B63}
+.dg-box.r-docker{fill:#D2E2F7;stroke:#1F58A6}
+.dg-box.r-user{fill:#F1E1F1;stroke:#8A3B86}
+.dg-set{fill:#0B1320;fill-opacity:.045;stroke:#26344A;stroke-width:1.2}
+.dg-set.r-docker{fill:#D2E2F7;fill-opacity:.45;stroke:#1F58A6}
+.dg-set.dg-plan{stroke-dasharray:6 5}
+.dg-note{fill:#F8FBFF;stroke:#B9CAE2;stroke-width:1}
+.dg-h{font-size:17px;font-weight:700}
+.dg-t{font-size:15px;font-weight:650}
+.dg-s{font-size:13.5px}
+.dg-m{font-size:13px;font-family:Consolas,Menlo,monospace}
+.dg-e{font-size:11.5px;font-weight:700;letter-spacing:.09em;fill:#26344A}
+.dg-l{font-size:13px;font-weight:650}
+.dg-x{font-size:20px;font-weight:700;fill:#1549B0}
+.dg-q{font-size:13.5px;font-style:italic;fill:#26344A}
+.dg-ok{fill:#17693F;font-weight:700} .dg-part{fill:#8F4E00;font-weight:700}
+.dg-open{fill:#5A616B;font-weight:700} .dg-no{fill:#B3362C;font-weight:700}
+.dg-badge{fill:#0B1320;stroke:none} .dg-bn{fill:#FFFFFF;font-size:13px;font-weight:700}
+.dg-dot-ok{fill:#17693F} .dg-dot-part{fill:#8F4E00} .dg-dot-open{fill:none;stroke:#5A616B;stroke-width:2} .dg-dot-stop{fill:#B3362C}
+.dg-ico{fill:none;stroke:#0B1320;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dg-ray{stroke:#0B6B63;stroke-width:1;fill:none;opacity:.75}
+.dg-area{fill:#0B6B63;fill-opacity:.14;stroke:none}
+.dg-area.dg-stop{fill:#B3362C;fill-opacity:.16}
+.dg-trace{stroke:#A8650A;stroke-width:2.6;fill:none;stroke-dasharray:1 6;stroke-linecap:round}
+.dg-wall{stroke:#0B1320;stroke-width:3;fill:none;stroke-linecap:square}
+.dg-robot{fill:#FBEBCF;stroke:#A8650A;stroke-width:1.8}
+.dg-file{fill:#F8FBFF;stroke:#26344A;stroke-width:1.2}
+.dg-hl{fill:#FFE9A8;stroke:none}
+.dg-bar{fill:#D2E2F7;stroke:#1F58A6;stroke-width:1.4}
+.dg-bar.dg-used{fill:#FBEBCF;stroke:#A8650A}
+.dg-axis{stroke:#26344A;stroke-width:1;fill:none}</style>
+<rect width="860" height="584" fill="#FFFFFF"/>
+<title id="dg-arch-title">Which parts does the system have, and who talks to whom?</title>
+<desc id="dg-arch-desc">The web browser shows the picture of the sim container. In the sim container, Gazebo calculates the world, the browser desktop sends the picture, and the bridge renames the topics. All containers send and receive ROS 2 messages on one network with domain 30. agent1 runs simple_agent.py and agent2 runs circle_agent.py (the values AGENT1 and AGENT2 in .env). stand_in_robot runs fake_robot.py and agent3 runs simple_agent.py; these two start only with --profile robot.</desc>
+<defs><marker id="dg-arch-h-line" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" class="dg-head"/></marker><marker id="dg-arch-h-flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" class="dg-head dg-flow"/></marker><marker id="dg-arch-h-video" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" class="dg-head dg-video"/></marker></defs>
+<rect x="200" y="16" width="644" height="156" rx="14" class="dg-set r-docker"/>
+<rect x="432" y="320" width="412" height="168" rx="14" class="dg-set dg-plan"/>
+<line x1="16" y1="536" x2="844" y2="536" class="dg-note"/>
+<rect x="696" y="548" width="40" height="20" rx="6" class="dg-set dg-plan"/>
+<path d="M532 560 L572 560" class="dg-line" marker-end="url(#dg-arch-h-line)"/>
+<path d="M348 560 L388 560" class="dg-line dg-flow" marker-end="url(#dg-arch-h-flow)"/>
+<path d="M100 560 L140 560" class="dg-line dg-video" marker-end="url(#dg-arch-h-video)"/>
+<path d="M736 280 L736 352" class="dg-line dg-flow" marker-end="url(#dg-arch-h-flow)" marker-start="url(#dg-arch-h-flow)"/>
+<path d="M536 280 L536 352" class="dg-line dg-flow" marker-end="url(#dg-arch-h-flow)" marker-start="url(#dg-arch-h-flow)"/>
+<path d="M316 280 L316 352" class="dg-line dg-flow" marker-end="url(#dg-arch-h-flow)" marker-start="url(#dg-arch-h-flow)"/>
+<path d="M108 280 L108 352" class="dg-line dg-flow" marker-end="url(#dg-arch-h-flow)" marker-start="url(#dg-arch-h-flow)"/>
+<path d="M728 148 L728 216" class="dg-line dg-flow" marker-end="url(#dg-arch-h-flow)" marker-start="url(#dg-arch-h-flow)"/>
+<path d="M608 100 L644 100" class="dg-line" marker-end="url(#dg-arch-h-line)" marker-start="url(#dg-arch-h-line)"/>
+<path d="M228 100 L168 100" class="dg-line dg-video" marker-end="url(#dg-arch-h-video)"/>
+<path d="M436 100 L400 100" class="dg-line dg-video" marker-end="url(#dg-arch-h-video)"/>
+<rect x="16" y="64" width="152" height="72" rx="10" class="dg-box r-user"/>
+<rect x="228" y="52" width="172" height="96" rx="10" class="dg-box"/>
+<rect x="436" y="52" width="172" height="96" rx="10" class="dg-box r-robot"/>
+<rect x="644" y="52" width="172" height="96" rx="10" class="dg-box r-topic"/>
+<rect x="16" y="216" width="828" height="64" rx="10" class="dg-box r-topic dg-focal"/>
+<rect x="16" y="352" width="184" height="88" rx="10" class="dg-box r-agent"/>
+<rect x="224" y="352" width="184" height="88" rx="10" class="dg-box r-agent"/>
+<rect x="448" y="352" width="180" height="88" rx="10" class="dg-box r-robot"/>
+<rect x="648" y="352" width="180" height="88" rx="10" class="dg-box r-agent"/>
+<text x="92" y="96" class="dg-t" text-anchor="middle">Web browser</text>
+<text x="92" y="116" class="dg-m" text-anchor="middle">localhost:6080</text>
+<text x="216" y="40" class="dg-e">CONTAINER</text>
+<text x="308" y="40" class="dg-m">sim</text>
+<text x="312" y="84" class="dg-t" text-anchor="middle">Browser desktop</text>
+<text x="312" y="104" class="dg-s" text-anchor="middle">sends the picture</text>
+<text x="312" y="124" class="dg-m" text-anchor="middle">noVNC, port 6080</text>
+<text x="520" y="84" class="dg-t" text-anchor="middle">Gazebo</text>
+<text x="520" y="104" class="dg-s" text-anchor="middle">runs the 3D world</text>
+<text x="520" y="124" class="dg-s" text-anchor="middle">robot1, robot2</text>
+<text x="728" y="84" class="dg-t" text-anchor="middle">Bridge</text>
+<text x="728" y="104" class="dg-s" text-anchor="middle">renames the topics</text>
+<text x="728" y="124" class="dg-m" text-anchor="middle">ros_gz_bridge</text>
+<text x="432" y="244" class="dg-t" text-anchor="middle">ROS 2 network</text>
+<text x="432" y="264" class="dg-m" text-anchor="middle">ROS_DOMAIN_ID=30 · UDPv4 · /&lt;robot&gt;/cmd_vel, /&lt;robot&gt;/scan, /&lt;robot&gt;/odom</text>
+<text x="108" y="380" class="dg-m" text-anchor="middle">agent1</text>
+<text x="108" y="400" class="dg-m" text-anchor="middle">simple_agent.py</text>
+<text x="108" y="420" class="dg-s" text-anchor="middle">drives robot1</text>
+<text x="316" y="380" class="dg-m" text-anchor="middle">agent2</text>
+<text x="316" y="400" class="dg-m" text-anchor="middle">circle_agent.py</text>
+<text x="316" y="420" class="dg-s" text-anchor="middle">drives robot2</text>
+<text x="448" y="472" class="dg-e">OPTIONAL</text>
+<text x="532" y="472" class="dg-m">--profile robot</text>
+<text x="536" y="380" class="dg-m" text-anchor="middle">stand_in_robot</text>
+<text x="536" y="400" class="dg-m" text-anchor="middle">fake_robot.py</text>
+<text x="536" y="420" class="dg-s" text-anchor="middle">acts as robot3</text>
+<text x="736" y="380" class="dg-m" text-anchor="middle">agent3</text>
+<text x="736" y="400" class="dg-m" text-anchor="middle">simple_agent.py</text>
+<text x="736" y="420" class="dg-s" text-anchor="middle">drives robot3</text>
+<text x="16" y="468" class="dg-m">.env: AGENT1=simple_agent, AGENT2=circle_agent</text>
+<text x="16" y="520" class="dg-q">The ROS 2 network is like one Kafka cluster: all containers meet there.</text>
+<text x="16" y="564" class="dg-e">LEGEND</text>
+<text x="152" y="564" class="dg-s">picture to the browser</text>
+<text x="400" y="564" class="dg-s">ROS 2 messages</text>
+<text x="584" y="564" class="dg-s">Gazebo data</text>
+<text x="748" y="564" class="dg-s">optional</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiMjE3Y2VlZi0xZjE2LTQ1MDUtYTlmZi04YTgzMjUyMzgyMjEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKXAkoBlJynkheHy+qsDozQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiMDRkMWExZi0wNjljLTQ5NmYtOGVhNi00MWRhODUzZmZiMmFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNox2wZwGOxzxbzMQYKy+LK+gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggBsDpGMzKs0eLSxIfZHIYrkKTvJuQrp1qA+fMSgx86G2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMtrVxOx4/6ZWMBlAPgVi8AAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDRArcBArFWB5s8GCoJ+XNyinTLOSFaXeDUa+u/p1sSSZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRi2Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmIyMTdjZWVmLTFmMTYtNDUwNS1hOWZmLThhODMyNTIzODIyMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjU2M2U1ZGI2LTgzNGEtNGU5My1hY2U2LTZhM2JhMzg5Y2MxN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAGwOkYzMqzR4tLEh9kchiuQpO8m5CunWoD58xKDHzobaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggjR+WD+sdD2Z3Rs0A94uV/TrIRJK7SJ6x+rJA6iPOWGWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggXqIlnS5oXsDHqnV6bb4+RZyYuBoNYhHtacWsw3+x9mV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQARk9bqIHJPs/po0kLiFbTXvhvT3mowZ577X22gDGXlZxgXSO6yNSF8P/BO6a4P8C+e18fTxSga57FfL28rFkgQ=</c2pa:manifest></metadata></svg>
